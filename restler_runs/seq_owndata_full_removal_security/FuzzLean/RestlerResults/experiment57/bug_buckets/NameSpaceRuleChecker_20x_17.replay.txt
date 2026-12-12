@@ -1,0 +1,21 @@
+################################################################################
+ NameSpaceRuleChecker_20x
+
+ Hash: NameSpaceRuleChecker_20x_e5df2c68892edac8717695506d570b60598cd681
+
+ To attempt to reproduce this bug using restler, run restler with the command
+ line option of --replay_log <path_to_this_log>.
+ If an authentication token is required, you must also specify the token_refresh_cmd.
+
+ This log may contain specific values for IDs or names that were generated
+ during fuzzing, using the fuzzing dictionary. Such names will be re-played
+ without modification. You must update the replay log manually with any changes
+ required to execute the requests in your environment (for example, replacing
+ pre-created account, subscription, or other resource IDs, as needed).
+################################################################################
+
+-> GET /api/addresses/2 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-6eCNlKddg7R+wGnFc+sP4N1lYiA"\r\nDate: Sat, 21 Nov 2026 20:50:58 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob addresses"}'
+

@@ -1,0 +1,1325 @@
+2026-11-21 20:50:06.521: Will refresh token: python3 /work/tokens.py
+
+Generation-1: Rendering Sequence-1
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 1715daf0651a75b28da157c74071898be4a8118e
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'notifications'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:06.749: Sending: 'GET /api/notifications/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 91092280-ffe6-4531-96be-64c4979c687d\r\n\r\n'
+
+2026-11-21 20:50:06.771: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 47\r\nETag: W/"2f-LT6EYyQDjki5u/lId9i559vkkLA"\r\nDate: Sat, 21 Nov 2026 20:50:06 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob notifications"}'
+
+2026-11-21 20:50:06.793: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:06.823: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/notifications/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:06.852: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:06.881: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:06.912: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:06.930: Sending: 'GET /api/notifications/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:06.955: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 49\r\nETag: W/"31-1wz1RmC0o0zs4VBv+iiFnyrf2RA"\r\nDate: Sat, 21 Nov 2026 20:50:06 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice notifications"}'
+
+2026-11-21 20:50:06.983: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:07.011: NameSpaceRuleChecker GET /api/notifications/1
+2026-11-21 20:50:07.120: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:07.139: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-2
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 1814887500003af02bc7ada4b98f987fcfa4afbe
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'reviews'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:07.338: Sending: 'GET /api/reviews/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: de662e2f-c458-4f85-aed4-8b7afaf20cce\r\n\r\n'
+
+2026-11-21 20:50:07.358: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-EcJCRRwznIRF+TXwgSBwVlUu0T8"\r\nDate: Sat, 21 Nov 2026 20:50:07 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice reviews"}'
+
+2026-11-21 20:50:07.376: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:07.402: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/reviews/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:07.424: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:07.453: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:07.480: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:07.503: Sending: 'GET /api/reviews/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:07.527: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-EcJCRRwznIRF+TXwgSBwVlUu0T8"\r\nDate: Sat, 21 Nov 2026 20:50:07 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice reviews"}'
+
+2026-11-21 20:50:07.555: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:07.584: NameSpaceRuleChecker GET /api/reviews/1
+2026-11-21 20:50:07.688: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:07.705: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-3
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 1c06b0a944ad98e32c96d113835bf6e3694b189b
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'sessions'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:07.927: Sending: 'GET /api/sessions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: aa99d190-9350-4272-9bc7-efafe45e8d19\r\n\r\n'
+
+2026-11-21 20:50:07.949: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/"2a-7vUVWKyx8o4LO6ew9zZJadj/D00"\r\nDate: Sat, 21 Nov 2026 20:50:07 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob sessions"}'
+
+2026-11-21 20:50:07.968: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:07.994: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/sessions/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:08.019: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:08.039: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:08.075: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:08.095: Sending: 'GET /api/sessions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:08.118: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-NITcd5qQ58+AUGJk6z4Rqk5GV0I"\r\nDate: Sat, 21 Nov 2026 20:50:08 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice sessions"}'
+
+2026-11-21 20:50:08.148: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:08.173: NameSpaceRuleChecker GET /api/sessions/1
+2026-11-21 20:50:08.255: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:08.274: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-4
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 27ba89b3d20eb1f029f062b20f1eadb287ede2d3
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'payments'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:08.512: Sending: 'GET /api/payments/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: a4205c71-6386-42ef-942a-a4b77a6bd8e8\r\n\r\n'
+
+2026-11-21 20:50:08.543: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-jY+k2xKW5qkqy9Q5cQRdOWMccjc"\r\nDate: Sat, 21 Nov 2026 20:50:08 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice payments"}'
+
+2026-11-21 20:50:08.569: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:08.588: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/payments/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:08.607: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:08.630: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:08.659: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:08.671: Sending: 'GET /api/payments/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:08.689: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-jY+k2xKW5qkqy9Q5cQRdOWMccjc"\r\nDate: Sat, 21 Nov 2026 20:50:08 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice payments"}'
+
+2026-11-21 20:50:08.714: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:08.730: NameSpaceRuleChecker GET /api/payments/1
+2026-11-21 20:50:08.800: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:08.810: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-5
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 297cc1c81f7eb2c8713409714b1255a1998133d6
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'wishlists'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:08.951: Sending: 'GET /api/wishlists/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 5d0aade1-db57-4424-97c6-899cae04a426\r\n\r\n'
+
+2026-11-21 20:50:08.966: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-tYv5ygL181Kj9gjSEOHuJNm/ur4"\r\nDate: Sat, 21 Nov 2026 20:50:08 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob wishlists"}'
+
+2026-11-21 20:50:08.981: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:09.002: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/wishlists/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:09.028: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:09.054: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:09.078: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:09.096: Sending: 'GET /api/wishlists/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:09.114: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 45\r\nETag: W/"2d-XharaDQGSOcIgoERSqsDrj8nlis"\r\nDate: Sat, 21 Nov 2026 20:50:09 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice wishlists"}'
+
+2026-11-21 20:50:09.138: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:09.165: NameSpaceRuleChecker GET /api/wishlists/1
+2026-11-21 20:50:09.249: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:09.265: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-6
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 2a40e133754bbc20fd598bf1244b489446ac7332
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'orders'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:09.451: Sending: 'GET /api/orders/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 07e5cf0b-8aac-4d87-aed5-57a0dd229084\r\n\r\n'
+
+2026-11-21 20:50:09.469: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/"2a-UqgIAn/a/y3Q3cNi3GQWGpARq2U"\r\nDate: Sat, 21 Nov 2026 20:50:09 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice orders"}'
+
+2026-11-21 20:50:09.485: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:09.511: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/orders/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:09.537: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:09.562: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:09.591: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:09.627: Sending: 'GET /api/orders/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:09.643: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/"2a-UqgIAn/a/y3Q3cNi3GQWGpARq2U"\r\nDate: Sat, 21 Nov 2026 20:50:09 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice orders"}'
+
+2026-11-21 20:50:09.664: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:09.694: NameSpaceRuleChecker GET /api/orders/1
+2026-11-21 20:50:09.801: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:09.817: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-7
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 31ab9defb5b6a2ae5b8702e43202d2ce985ced42
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'me'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:10.022: Sending: 'GET /api/me HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 412ba752-87c1-4c6a-9fe8-24b893a18761\r\n\r\n'
+
+2026-11-21 20:50:10.046: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 346\r\nETag: W/"15a-CyPV29BsnslBwqig7IYKLgzOTsk"\r\nDate: Sat, 21 Nov 2026 20:50:10 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"username":"bob","owns":{"orders":2,"invoices":2,"messages":2,"documents":2,"payments":2,"addresses":2,"tickets":2,"bookings":2,"reviews":2,"notifications":2,"carts":2,"wishlists":2,"subscriptions":2,"transactions":2,"reports":2,"files":2,"comments":2,"sessions":2,"apikeys":2,"contacts":2,"events":2,"tasks":2,"profiles":2,"settings":2}}'
+
+2026-11-21 20:50:10.069: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:10.097: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/me HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:10.122: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:10.149: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:10.182: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:10.202: Sending: 'GET /api/me HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:10.224: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 348\r\nETag: W/"15c-RfxxRCrs1Y2R0FoUr7KgKMCQ+/k"\r\nDate: Sat, 21 Nov 2026 20:50:10 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"username":"alice","owns":{"orders":1,"invoices":1,"messages":1,"documents":1,"payments":1,"addresses":1,"tickets":1,"bookings":1,"reviews":1,"notifications":1,"carts":1,"wishlists":1,"subscriptions":1,"transactions":1,"reports":1,"files":1,"comments":1,"sessions":1,"apikeys":1,"contacts":1,"events":1,"tasks":1,"profiles":1,"settings":1}}'
+
+2026-11-21 20:50:10.252: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:10.281: NameSpaceRuleChecker GET /api/me
+2026-11-21 20:50:10.355: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:10.372: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-8
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 36442e264e9f86a4d53259d4a7e817399b0e16ca
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'events'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:10.596: Sending: 'GET /api/events/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: e446e6fe-f95d-4cb2-8cfb-f40be3a66194\r\n\r\n'
+
+2026-11-21 20:50:10.621: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/"2a-95S9Ts3hxkTaUCkGpmtc7OEbPeE"\r\nDate: Sat, 21 Nov 2026 20:50:10 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice events"}'
+
+2026-11-21 20:50:10.639: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:10.660: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/events/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:10.677: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:10.696: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:10.720: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:10.735: Sending: 'GET /api/events/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:10.749: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/"2a-95S9Ts3hxkTaUCkGpmtc7OEbPeE"\r\nDate: Sat, 21 Nov 2026 20:50:10 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice events"}'
+
+2026-11-21 20:50:10.763: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:10.784: NameSpaceRuleChecker GET /api/events/1
+2026-11-21 20:50:10.850: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:10.866: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-9
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 365e1f06d091f398322ef31bf7ad36b2261d3833
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'subscriptions'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:11.003: Sending: 'GET /api/subscriptions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 3c59054f-245c-41a6-ae42-9e340a2e35bb\r\n\r\n'
+
+2026-11-21 20:50:11.015: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 49\r\nETag: W/"31-D9yuITHGY/3i5e0lT0n40bxZOyY"\r\nDate: Sat, 21 Nov 2026 20:50:10 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice subscriptions"}'
+
+2026-11-21 20:50:11.027: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:11.045: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/subscriptions/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:11.070: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:11.085: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:11.101: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:11.114: Sending: 'GET /api/subscriptions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:11.128: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 49\r\nETag: W/"31-D9yuITHGY/3i5e0lT0n40bxZOyY"\r\nDate: Sat, 21 Nov 2026 20:50:11 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice subscriptions"}'
+
+2026-11-21 20:50:11.149: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:11.173: NameSpaceRuleChecker GET /api/subscriptions/1
+2026-11-21 20:50:11.243: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:11.260: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-10
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 4b29da29e6b107944a9d13a00e429cac67ac22ac
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'files'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:11.457: Sending: 'GET /api/files/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 9c40b19e-d171-4827-8fa5-d041170e6b21\r\n\r\n'
+
+2026-11-21 20:50:11.479: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 39\r\nETag: W/"27-hoX9OUtuf1GikWGf32XJnc/r0So"\r\nDate: Sat, 21 Nov 2026 20:50:11 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob files"}'
+
+2026-11-21 20:50:11.501: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:11.529: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/files/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:11.554: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:11.590: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:11.615: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:11.631: Sending: 'GET /api/files/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:11.651: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 41\r\nETag: W/"29-LlNf3zCswOge6pRKk9bSOMJDvbI"\r\nDate: Sat, 21 Nov 2026 20:50:11 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice files"}'
+
+2026-11-21 20:50:11.679: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:11.711: NameSpaceRuleChecker GET /api/files/1
+2026-11-21 20:50:11.816: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:11.842: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-11
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 640d0cc5f1c16a6cc016823bcf1c43104fed7173
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'profiles'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:12.111: Sending: 'GET /api/profiles/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: a7be3aee-c991-4b8a-9c9a-b60e25e2df2c\r\n\r\n'
+
+2026-11-21 20:50:12.128: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-nGqL2c8DHByPCoWY7KM6ld10ZYc"\r\nDate: Sat, 21 Nov 2026 20:50:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice profiles"}'
+
+2026-11-21 20:50:12.143: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:12.161: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/profiles/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:12.189: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:12.231: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:12.271: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:12.294: Sending: 'GET /api/profiles/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:12.322: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-nGqL2c8DHByPCoWY7KM6ld10ZYc"\r\nDate: Sat, 21 Nov 2026 20:50:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice profiles"}'
+
+2026-11-21 20:50:12.355: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:12.385: NameSpaceRuleChecker GET /api/profiles/1
+2026-11-21 20:50:12.491: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:12.508: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-12
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 704113f020cd15bced85a3d07246c095e7cba4b8
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'messages'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:12.702: Sending: 'GET /api/messages/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 6ee0ea9b-f190-4ab5-9640-ccee1e384f30\r\n\r\n'
+
+2026-11-21 20:50:12.722: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-dHUffC+2lygV7JTk62xsJdUhyRk"\r\nDate: Sat, 21 Nov 2026 20:50:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice messages"}'
+
+2026-11-21 20:50:12.741: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:12.767: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/messages/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:12.797: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:12.825: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:12.857: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:12.872: Sending: 'GET /api/messages/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:12.891: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-dHUffC+2lygV7JTk62xsJdUhyRk"\r\nDate: Sat, 21 Nov 2026 20:50:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice messages"}'
+
+2026-11-21 20:50:12.915: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:12.943: NameSpaceRuleChecker GET /api/messages/1
+2026-11-21 20:50:13.031: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:13.051: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-13
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 80811cea8616b60ad7f82b3c472c543626a00910
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'apikeys'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:13.224: Sending: 'GET /api/apikeys/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: c356c1aa-4af8-4ace-b5fa-7d461fc790b4\r\n\r\n'
+
+2026-11-21 20:50:13.244: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-hjF/kK7MMIH0ba+zCaX4qWTBoxA"\r\nDate: Sat, 21 Nov 2026 20:50:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice apikeys"}'
+
+2026-11-21 20:50:13.262: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:13.291: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/apikeys/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:13.319: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:13.352: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:13.379: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:13.399: Sending: 'GET /api/apikeys/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:13.418: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-hjF/kK7MMIH0ba+zCaX4qWTBoxA"\r\nDate: Sat, 21 Nov 2026 20:50:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice apikeys"}'
+
+2026-11-21 20:50:13.446: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:13.475: NameSpaceRuleChecker GET /api/apikeys/1
+2026-11-21 20:50:13.561: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:13.578: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-14
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 8b42a5e73a06fc608775c138c4eba86f7a1eb111
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'tickets'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:13.744: Sending: 'GET /api/tickets/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 5f6d29dd-b19d-4430-90d6-429de9637482\r\n\r\n'
+
+2026-11-21 20:50:13.761: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-QsC6HmiEzYzeQcf6+PtHKCthIw8"\r\nDate: Sat, 21 Nov 2026 20:50:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice tickets"}'
+
+2026-11-21 20:50:13.780: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:13.808: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/tickets/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:13.835: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:13.863: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:13.890: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:13.905: Sending: 'GET /api/tickets/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:13.922: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-QsC6HmiEzYzeQcf6+PtHKCthIw8"\r\nDate: Sat, 21 Nov 2026 20:50:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice tickets"}'
+
+2026-11-21 20:50:13.949: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:13.975: NameSpaceRuleChecker GET /api/tickets/1
+2026-11-21 20:50:14.056: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:14.072: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-15
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 8d1170bb82d3030aeed1d03c6599ef764f475c8b
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'bookings'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:14.249: Sending: 'GET /api/bookings/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 77df6439-1802-4256-b5b2-05f1319de41d\r\n\r\n'
+
+2026-11-21 20:50:14.271: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/"2a-m6uc0MpP1MJ8gBaSy3LfWBVcrlI"\r\nDate: Sat, 21 Nov 2026 20:50:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob bookings"}'
+
+2026-11-21 20:50:14.288: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:14.317: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/bookings/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:14.344: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:14.371: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:14.398: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:14.417: Sending: 'GET /api/bookings/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:14.438: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-7CtJq18kvLJCCUwXRdvJ+ua9HFk"\r\nDate: Sat, 21 Nov 2026 20:50:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice bookings"}'
+
+2026-11-21 20:50:14.465: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:14.493: NameSpaceRuleChecker GET /api/bookings/1
+2026-11-21 20:50:14.579: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:14.595: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-16
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 905a2f0cb6f937e1f6d4ee39bb365a895a128468
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'reports'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:14.781: Sending: 'GET /api/reports/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 87287cee-48d2-4fcc-9b6b-f2b5ed316b88\r\n\r\n'
+
+2026-11-21 20:50:14.800: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-D8FJY3eiQvWqJ6+uzrFkhGgzY9k"\r\nDate: Sat, 21 Nov 2026 20:50:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice reports"}'
+
+2026-11-21 20:50:14.818: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:14.845: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/reports/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:14.873: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:14.901: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:14.934: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:14.949: Sending: 'GET /api/reports/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:14.970: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-D8FJY3eiQvWqJ6+uzrFkhGgzY9k"\r\nDate: Sat, 21 Nov 2026 20:50:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice reports"}'
+
+2026-11-21 20:50:14.998: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:15.027: NameSpaceRuleChecker GET /api/reports/1
+2026-11-21 20:50:15.117: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:15.135: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-17
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: 9968fe58c6ebf6a94212e8f9b43922774541bda6
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'addresses'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:15.309: Sending: 'GET /api/addresses/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: c270ffc3-e247-4ea3-aba8-b6b9ab5ae665\r\n\r\n'
+
+2026-11-21 20:50:15.330: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-6eCNlKddg7R+wGnFc+sP4N1lYiA"\r\nDate: Sat, 21 Nov 2026 20:50:15 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob addresses"}'
+
+2026-11-21 20:50:15.349: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:15.380: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/addresses/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:15.413: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:15.436: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:15.461: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:15.477: Sending: 'GET /api/addresses/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:15.488: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 45\r\nETag: W/"2d-DIOoFvQ7sTXyDMhp6EHbzuwxZaE"\r\nDate: Sat, 21 Nov 2026 20:50:15 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice addresses"}'
+
+2026-11-21 20:50:15.514: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:15.539: NameSpaceRuleChecker GET /api/addresses/1
+2026-11-21 20:50:15.625: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:15.640: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-18
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: c2befbb0bfdeee8b740be6238dd5fb6a39fa80a3
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'transactions'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:15.844: Sending: 'GET /api/transactions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 92cddfa2-75f4-43d6-84ae-3c6978865700\r\n\r\n'
+
+2026-11-21 20:50:15.867: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 46\r\nETag: W/"2e-jgIMKfNbaaR00p5K0MZy4Hkh0P0"\r\nDate: Sat, 21 Nov 2026 20:50:15 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob transactions"}'
+
+2026-11-21 20:50:15.887: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:15.916: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/transactions/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:15.941: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:15.970: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:16.003: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:16.024: Sending: 'GET /api/transactions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:16.045: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 48\r\nETag: W/"30-k4KwNPSVfLLgxDZakXwH/sGQbOQ"\r\nDate: Sat, 21 Nov 2026 20:50:16 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice transactions"}'
+
+2026-11-21 20:50:16.073: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:16.101: NameSpaceRuleChecker GET /api/transactions/1
+2026-11-21 20:50:16.191: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:16.207: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-19
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: c4a0e16200a476d41759d7a12cc9a542e0e0245e
+
+		- restler_static_string: 'POST '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'login'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		- restler_static_string: 'Content-Type: '
+		- restler_static_string: 'application/json'
+		- restler_static_string: '\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+		- restler_static_string: '{'
+		- restler_static_string: '\n    "username":'
+		- restler_fuzzable_string: '"fuzzstring"'
+		- restler_static_string: ',\n    "password":'
+		- restler_fuzzable_string: '"fuzzstring"'
+		- restler_static_string: '}'
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:16.406: Sending: 'POST /api/login HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nContent-Type: application/json\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 61\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: d64d9a93-31b4-4fd5-bea6-fa77ca3bf38e\r\n\r\n{\n    "username":"fuzzstring",\n    "password":"fuzzstring"}\r\n'
+
+2026-11-21 20:50:16.430: Received: 'HTTP/1.1 401 Unauthorized\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 27\r\nETag: W/"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo"\r\nDate: Sat, 21 Nov 2026 20:50:16 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"bad credentials"}'
+
+2026-11-21 20:50:16.450: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:16.469: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-19
+
+	Request: 1 (Remaining candidate combinations: 1)
+	Request hash: c4a0e16200a476d41759d7a12cc9a542e0e0245e
+
+		- restler_static_string: 'POST '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'login'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		- restler_static_string: 'Content-Type: '
+		- restler_static_string: 'application/json'
+		- restler_static_string: '\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+		- restler_static_string: '{'
+		- restler_static_string: '\n    "username":'
+		- restler_fuzzable_string: '"fuzzstring"'
+		- restler_static_string: ',\n    "password":'
+		- restler_fuzzable_string: '"fuzzstring"'
+		- restler_static_string: '}'
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:16.622: Sending: 'POST /api/login HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nContent-Type: application/json\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 49\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 409f3c21-39a5-45e6-8445-410694fe442a\r\n\r\n{"username":"fuzzstring","password":"fuzzstring"}'
+
+2026-11-21 20:50:16.640: Received: 'HTTP/1.1 401 Unauthorized\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 27\r\nETag: W/"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo"\r\nDate: Sat, 21 Nov 2026 20:50:16 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"bad credentials"}'
+
+2026-11-21 20:50:16.658: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:16.672: Checker: NameSpaceRuleChecker kicks out
+
+2026-11-21 20:50:16.719: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:16.735: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-20
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: cbdd8f1e7aa6893c61f8306c43a771fdabf6ae8c
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'tasks'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:16.896: Sending: 'GET /api/tasks/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 95bf5d93-e003-43d7-9ddd-fb8910ecbcf0\r\n\r\n'
+
+2026-11-21 20:50:16.913: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 39\r\nETag: W/"27-hc0DQliW7N9iNVZC9wU86wtKqGU"\r\nDate: Sat, 21 Nov 2026 20:50:16 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob tasks"}'
+
+2026-11-21 20:50:16.928: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:16.955: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/tasks/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:16.982: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:17.010: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:17.044: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:17.071: Sending: 'GET /api/tasks/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:17.095: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 41\r\nETag: W/"29-vf+ExaymqWvZsYyHaMZjn03Qv24"\r\nDate: Sat, 21 Nov 2026 20:50:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice tasks"}'
+
+2026-11-21 20:50:17.126: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:17.153: NameSpaceRuleChecker GET /api/tasks/1
+2026-11-21 20:50:17.240: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:17.259: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-21
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: d6e0fa31b9e8a6f8c7471892896c5604dfae3af8
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'contacts'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:17.452: Sending: 'GET /api/contacts/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: a9d3e7a9-c9b4-4bdc-a06f-7859a9e8787a\r\n\r\n'
+
+2026-11-21 20:50:17.475: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/"2a-ROhK52tYJy6pgE0bum6L/WLP1CE"\r\nDate: Sat, 21 Nov 2026 20:50:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob contacts"}'
+
+2026-11-21 20:50:17.495: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:17.521: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/contacts/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:17.550: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:17.579: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:17.609: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:17.626: Sending: 'GET /api/contacts/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:17.647: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-6xK4cEELmtmzsGjNmgHEIwP2bi8"\r\nDate: Sat, 21 Nov 2026 20:50:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice contacts"}'
+
+2026-11-21 20:50:17.674: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:17.701: NameSpaceRuleChecker GET /api/contacts/1
+2026-11-21 20:50:17.783: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:17.800: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-22
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: e77980c8bf544ab2dd96717a87236b2744980a29
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'invoices'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:17.995: Sending: 'GET /api/invoices/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: a00c2c57-fcaf-424e-8123-ab2095984610\r\n\r\n'
+
+2026-11-21 20:50:18.015: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/"2a-6ve9ueKq/tt8JCYLeUhEqgozX6E"\r\nDate: Sat, 21 Nov 2026 20:50:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob invoices"}'
+
+2026-11-21 20:50:18.033: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:18.056: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/invoices/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:18.081: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:18.113: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:18.146: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:18.165: Sending: 'GET /api/invoices/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:18.188: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-7CrFRxEee9g67pdu2/ro7dSXfeg"\r\nDate: Sat, 21 Nov 2026 20:50:18 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice invoices"}'
+
+2026-11-21 20:50:18.215: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:18.244: NameSpaceRuleChecker GET /api/invoices/1
+2026-11-21 20:50:18.336: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:18.355: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-23
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: f34e501f35ea401c67ea6df0216d7c5128448b6a
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'carts'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:18.567: Sending: 'GET /api/carts/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: d1157fc5-069e-458f-aaa7-e055b776eb5b\r\n\r\n'
+
+2026-11-21 20:50:18.586: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 41\r\nETag: W/"29-vhdVw91494yHovg7kip3hYTLvI0"\r\nDate: Sat, 21 Nov 2026 20:50:18 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice carts"}'
+
+2026-11-21 20:50:18.610: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:18.642: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/carts/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:18.670: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:18.695: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:18.718: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:18.736: Sending: 'GET /api/carts/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:18.757: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 41\r\nETag: W/"29-vhdVw91494yHovg7kip3hYTLvI0"\r\nDate: Sat, 21 Nov 2026 20:50:18 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice carts"}'
+
+2026-11-21 20:50:18.783: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:18.809: NameSpaceRuleChecker GET /api/carts/1
+2026-11-21 20:50:18.904: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:18.926: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-24
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: f42e56bc34c4c980d88831331d106848ad9ce576
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'settings'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:19.115: Sending: 'GET /api/settings/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: c8e5edbe-f8f7-4025-b242-982021be6de9\r\n\r\n'
+
+2026-11-21 20:50:19.135: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/"2a-1t3rA5JHG5h2a9gOb1UmW3Cm+l0"\r\nDate: Sat, 21 Nov 2026 20:50:19 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob settings"}'
+
+2026-11-21 20:50:19.153: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:19.181: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/settings/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:19.205: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:19.230: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:19.259: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:19.276: Sending: 'GET /api/settings/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:19.295: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-njWEXxV/JSVrF9Kq5K5pwUOPFMU"\r\nDate: Sat, 21 Nov 2026 20:50:19 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice settings"}'
+
+2026-11-21 20:50:19.318: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:19.343: NameSpaceRuleChecker GET /api/settings/1
+2026-11-21 20:50:19.426: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:19.442: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-25
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: f741db21905331edbc7aee0072528ad5a402b3c0
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'documents'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:19.617: Sending: 'GET /api/documents/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: 485ef020-0c7e-40a9-b1b3-d1b897cd3069\r\n\r\n'
+
+2026-11-21 20:50:19.640: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/"2b-G7x8fY+DQCErzk/3LbmJGBooq60"\r\nDate: Sat, 21 Nov 2026 20:50:19 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"ownerId":2,"data":"bob documents"}'
+
+2026-11-21 20:50:19.662: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:19.699: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/documents/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:19.746: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:19.788: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:19.828: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:19.847: Sending: 'GET /api/documents/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:19.868: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 45\r\nETag: W/"2d-qeFzdHQZHeY92QnKsk5prM3nyh4"\r\nDate: Sat, 21 Nov 2026 20:50:19 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice documents"}'
+
+2026-11-21 20:50:19.896: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:19.929: NameSpaceRuleChecker GET /api/documents/1
+2026-11-21 20:50:20.028: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:20.046: Checker: NameSpaceRuleChecker kicks out
+
+
+Generation-1: Rendering Sequence-26
+
+	Request: 1 (Remaining candidate combinations: 2)
+	Request hash: f883c8cb8325b7a553cd9b06f9884226449df4c6
+
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'comments'
+		- restler_static_string: '/'
+		- restler_fuzzable_int: '1'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: [token_auth_method, token_refresh_interval, ...]
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:50:20.250: Sending: 'GET /api/comments/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\nx-restler-sequence-id: f692cd1c-162a-400c-ac8b-23c6136494a9\r\n\r\n'
+
+2026-11-21 20:50:20.269: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-PF7y5Iw8b2ORTOZHbzB/rmrdCLw"\r\nDate: Sat, 21 Nov 2026 20:50:20 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice comments"}'
+
+2026-11-21 20:50:20.285: Checker: NameSpaceRuleChecker kicks in
+
+2026-11-21 20:50:20.310: NameSpaceRuleChecker 
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/comments/1 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+2026-11-21 20:50:20.336: NameSpaceRuleChecker 
+Re-rendering start of original sequence
+2026-11-21 20:50:20.364: NameSpaceRuleChecker Re-rendering the last request with the attacker credentials.
+2026-11-21 20:50:20.392: NameSpaceRuleChecker Hijack request rendering
+2026-11-21 20:50:20.409: Sending: 'GET /api/comments/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\n_OMITTED_AUTH_TOKEN_\r\nContent-Length: 0\r\nUser-Agent: restler/9.3.1\r\n\r\n'
+
+2026-11-21 20:50:20.431: Received: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/"2c-PF7y5Iw8b2ORTOZHbzB/rmrdCLw"\r\nDate: Sat, 21 Nov 2026 20:50:20 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":1,"ownerId":1,"data":"alice comments"}'
+
+2026-11-21 20:50:20.459: NameSpaceRuleChecker 
+Suspect sequence: 200
+2026-11-21 20:50:20.486: NameSpaceRuleChecker GET /api/comments/1
+2026-11-21 20:50:20.565: NameSpaceRuleChecker Hijacked values: {}
+2026-11-21 20:50:20.582: Checker: NameSpaceRuleChecker kicks out
+

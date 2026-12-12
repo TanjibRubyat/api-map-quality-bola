@@ -1,0 +1,46 @@
+{
+  "401": {
+    "28b56da4-9f3e-4334-aee4-861c7e7cc75d": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "POST",
+            "path": "/api/login",
+            "query": "",
+            "body": "{\"username\":\"fuzzstring\",\"password\":\"fuzzstring\"}"
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 401,
+            "codeDescription": "Unauthorized",
+            "content": "{\"error\":\"bad credentials\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "cfe9dd9c-1d73-42dd-93a5-4367b01c44d0": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "POST",
+            "path": "/api/login",
+            "query": "",
+            "body": "{\n    \"username\":\"fuzzstring\",\n    \"password\":\"fuzzstring\"}\r\n"
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 401,
+            "codeDescription": "Unauthorized",
+            "content": "{\"error\":\"bad credentials\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ]
+  }
+}

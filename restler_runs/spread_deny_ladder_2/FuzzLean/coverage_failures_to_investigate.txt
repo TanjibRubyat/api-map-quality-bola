@@ -1,0 +1,218 @@
+This file contains the failing requests, ordered by the number of blocked dependent requests.
+To improve coverage, fix the failing requests in the order listed in this file.
+
+Note: some requests are labeled as 'sequence failure'.
+This means the request depends on another request that is failing intermittently.
+For example, a DELETE request for a resource may be skipped because the resource
+PUT request failed due to exceeding quota.  The same PUT request succeeded earlier (and may
+succeed later depending on the resource clean-up behavior in the service), so it is
+considered an intermittent failure.
+
+-----------------------------------------------
+Request: Get /api/notifications/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/notifications/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:04 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/notifications/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:05 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/sessions/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/sessions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:06 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/sessions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:06 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/wishlists/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/wishlists/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:07 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/wishlists/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:07 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/files/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/files/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:09 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/files/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:09 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/bookings/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/bookings/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/bookings/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/addresses/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/addresses/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/addresses/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/transactions/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/transactions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/transactions/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Post /api/login
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> POST /api/login HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nContent-Type: application/json\r\nAUTHORIZATION TOKEN\r\n\r\n{\n    "username":"fuzzstring",\n    "password":"fuzzstring"}\r\n
+	< HTTP/1.1 401 Unauthorized\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 27\r\nETag: W/"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo"\r\nDate: Sat, 21 Nov 2026 20:55:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"bad credentials"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> POST /api/login HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nContent-Type: application/json\r\nAUTHORIZATION TOKEN\r\n\r\n{"username":"fuzzstring","password":"fuzzstring"}
+	< HTTP/1.1 401 Unauthorized\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 27\r\nETag: W/"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo"\r\nDate: Sat, 21 Nov 2026 20:55:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"bad credentials"}
+
+
+-----------------------------------------------
+Request: Get /api/tasks/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/tasks/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:15 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/tasks/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:15 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/contacts/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/contacts/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:15 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/contacts/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:15 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/invoices/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/invoices/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:16 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/invoices/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:16 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/settings/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/settings/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/settings/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+-----------------------------------------------
+Request: Get /api/documents/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/documents/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/documents/1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 403 Forbidden\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-YxhEIACbJdL+t73q4n5kSAv7LD0"\r\nDate: Sat, 21 Nov 2026 20:55:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"forbidden"}
+
+

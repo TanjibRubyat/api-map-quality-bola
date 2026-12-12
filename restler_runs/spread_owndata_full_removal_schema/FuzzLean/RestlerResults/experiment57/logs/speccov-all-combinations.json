@@ -1,0 +1,1083 @@
+{
+    "1715daf0651a75b28da157c74071898be4a8118e_1": {
+        "verb": "GET",
+        "endpoint": "/api/notifications/{id}",
+        "verb_endpoint": "GET /api/notifications/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 0,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:52",
+            "request_verb": "GET",
+            "request_uri": "/api/notifications/11",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 48",
+                "ETag: W/\"30-SsyO3ojAyeXFfnGCySFWcN2u3is\"",
+                "Date: Sat, 21 Nov 2026 20:56:52 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":11,\"ownerId\":2,\"data\":\"bob notifications\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "1814887500003af02bc7ada4b98f987fcfa4afbe_1": {
+        "verb": "GET",
+        "endpoint": "/api/reviews/{id}",
+        "verb_endpoint": "GET /api/reviews/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 1,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:53",
+            "request_verb": "GET",
+            "request_uri": "/api/reviews/10",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-DpLf0I2fVmw9btC7hjNUHqWJSLM\"",
+                "Date: Sat, 21 Nov 2026 20:56:53 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":10,\"ownerId\":2,\"data\":\"bob reviews\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "1c06b0a944ad98e32c96d113835bf6e3694b189b_1": {
+        "verb": "GET",
+        "endpoint": "/api/sessions/{id}",
+        "verb_endpoint": "GET /api/sessions/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 2,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:53",
+            "request_verb": "GET",
+            "request_uri": "/api/sessions/19",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 43",
+                "ETag: W/\"2b-4mTE8N0IE4fRANuyimZ0M+5vYcI\"",
+                "Date: Sat, 21 Nov 2026 20:56:53 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":19,\"ownerId\":2,\"data\":\"bob sessions\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "27ba89b3d20eb1f029f062b20f1eadb287ede2d3_1": {
+        "verb": "GET",
+        "endpoint": "/api/payments/{id}",
+        "verb_endpoint": "GET /api/payments/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 3,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:54",
+            "request_verb": "GET",
+            "request_uri": "/api/payments/6",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-obDgWrpduChJsh4IFVkFLZVs3MQ\"",
+                "Date: Sat, 21 Nov 2026 20:56:54 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":6,\"ownerId\":2,\"data\":\"bob payments\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "297cc1c81f7eb2c8713409714b1255a1998133d6_1": {
+        "verb": "GET",
+        "endpoint": "/api/wishlists/{id}",
+        "verb_endpoint": "GET /api/wishlists/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 4,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:54",
+            "request_verb": "GET",
+            "request_uri": "/api/wishlists/13",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 44",
+                "ETag: W/\"2c-fZHtBuC8gea9Zo2fZtGwuhtIOCY\"",
+                "Date: Sat, 21 Nov 2026 20:56:54 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":13,\"ownerId\":2,\"data\":\"bob wishlists\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "2a40e133754bbc20fd598bf1244b489446ac7332_1": {
+        "verb": "GET",
+        "endpoint": "/api/orders/{id}",
+        "verb_endpoint": "GET /api/orders/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 5,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:55",
+            "request_verb": "GET",
+            "request_uri": "/api/orders/2",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 40",
+                "ETag: W/\"28-smmaX5PRkGsKXRXnHDxuLPg8A6c\"",
+                "Date: Sat, 21 Nov 2026 20:56:55 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":2,\"ownerId\":2,\"data\":\"bob orders\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "31ab9defb5b6a2ae5b8702e43202d2ce985ced42_1": {
+        "verb": "GET",
+        "endpoint": "/api/me",
+        "verb_endpoint": "GET /api/me",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 6,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:55",
+            "request_verb": "GET",
+            "request_uri": "/api/me",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 357",
+                "ETag: W/\"165-sEt/TU1od76hXknn0QuwOR1DN1k\"",
+                "Date: Sat, 21 Nov 2026 20:56:55 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":2,\"username\":\"bob\",\"owns\":{\"orders\":2,\"invoices\":3,\"messages\":4,\"documents\":5,\"payments\":6,\"addresses\":7,\"tickets\":8,\"bookings\":9,\"reviews\":10,\"notifications\":11,\"carts\":12,\"wishlists\":13,\"subscriptions\":14,\"transactions\":15,\"reports\":16,\"files\":17,\"comments\":18,\"sessions\":19,\"apikeys\":20,\"contacts\":2,\"events\":3,\"tasks\":4,\"profiles\":5,\"settings\":6}}"
+        },
+        "tracked_parameters": {}
+    },
+    "36442e264e9f86a4d53259d4a7e817399b0e16ca_1": {
+        "verb": "GET",
+        "endpoint": "/api/events/{id}",
+        "verb_endpoint": "GET /api/events/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 7,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:56",
+            "request_verb": "GET",
+            "request_uri": "/api/events/3",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 40",
+                "ETag: W/\"28-4Gk5f4SLLaXBt658jgQQHVmuLug\"",
+                "Date: Sat, 21 Nov 2026 20:56:56 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":3,\"ownerId\":2,\"data\":\"bob events\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "365e1f06d091f398322ef31bf7ad36b2261d3833_1": {
+        "verb": "GET",
+        "endpoint": "/api/subscriptions/{id}",
+        "verb_endpoint": "GET /api/subscriptions/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 8,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:56",
+            "request_verb": "GET",
+            "request_uri": "/api/subscriptions/14",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 48",
+                "ETag: W/\"30-eJUu+ACxbkULzhUCx9kVsM1c7eA\"",
+                "Date: Sat, 21 Nov 2026 20:56:56 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":14,\"ownerId\":2,\"data\":\"bob subscriptions\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "4b29da29e6b107944a9d13a00e429cac67ac22ac_1": {
+        "verb": "GET",
+        "endpoint": "/api/files/{id}",
+        "verb_endpoint": "GET /api/files/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 9,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:57",
+            "request_verb": "GET",
+            "request_uri": "/api/files/17",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 40",
+                "ETag: W/\"28-MTJfl0kEZqBcSjwE251VIWnJGEA\"",
+                "Date: Sat, 21 Nov 2026 20:56:57 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":17,\"ownerId\":2,\"data\":\"bob files\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "640d0cc5f1c16a6cc016823bcf1c43104fed7173_1": {
+        "verb": "GET",
+        "endpoint": "/api/profiles/{id}",
+        "verb_endpoint": "GET /api/profiles/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 10,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:57",
+            "request_verb": "GET",
+            "request_uri": "/api/profiles/5",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-8jXY/jZF4Cs7BERE3ineq4Mw0ZQ\"",
+                "Date: Sat, 21 Nov 2026 20:56:57 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":5,\"ownerId\":2,\"data\":\"bob profiles\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "704113f020cd15bced85a3d07246c095e7cba4b8_1": {
+        "verb": "GET",
+        "endpoint": "/api/messages/{id}",
+        "verb_endpoint": "GET /api/messages/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 11,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:58",
+            "request_verb": "GET",
+            "request_uri": "/api/messages/4",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-m+rMQGWnEaqKILuqVWBB8MxCi+I\"",
+                "Date: Sat, 21 Nov 2026 20:56:58 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":4,\"ownerId\":2,\"data\":\"bob messages\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "80811cea8616b60ad7f82b3c472c543626a00910_1": {
+        "verb": "GET",
+        "endpoint": "/api/apikeys/{id}",
+        "verb_endpoint": "GET /api/apikeys/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 12,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:59",
+            "request_verb": "GET",
+            "request_uri": "/api/apikeys/20",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-SDiVW5wz7G77G+1c1F2pucA/Xgw\"",
+                "Date: Sat, 21 Nov 2026 20:56:59 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":20,\"ownerId\":2,\"data\":\"bob apikeys\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "8b42a5e73a06fc608775c138c4eba86f7a1eb111_1": {
+        "verb": "GET",
+        "endpoint": "/api/tickets/{id}",
+        "verb_endpoint": "GET /api/tickets/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 13,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:56:59",
+            "request_verb": "GET",
+            "request_uri": "/api/tickets/8",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 41",
+                "ETag: W/\"29-Lzyh6cIx5DtMKxHsn4qgsdehpMA\"",
+                "Date: Sat, 21 Nov 2026 20:56:59 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":8,\"ownerId\":2,\"data\":\"bob tickets\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "8d1170bb82d3030aeed1d03c6599ef764f475c8b_1": {
+        "verb": "GET",
+        "endpoint": "/api/bookings/{id}",
+        "verb_endpoint": "GET /api/bookings/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 14,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:00",
+            "request_verb": "GET",
+            "request_uri": "/api/bookings/9",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-DY/Tg15Qijdf9cIxPjfcpSPnmA4\"",
+                "Date: Sat, 21 Nov 2026 20:57:00 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":9,\"ownerId\":2,\"data\":\"bob bookings\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "905a2f0cb6f937e1f6d4ee39bb365a895a128468_1": {
+        "verb": "GET",
+        "endpoint": "/api/reports/{id}",
+        "verb_endpoint": "GET /api/reports/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 15,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:01",
+            "request_verb": "GET",
+            "request_uri": "/api/reports/16",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-fGau1VZ9RaQaxmh9lfA7Ep5eSP0\"",
+                "Date: Sat, 21 Nov 2026 20:57:00 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":16,\"ownerId\":2,\"data\":\"bob reports\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "9968fe58c6ebf6a94212e8f9b43922774541bda6_1": {
+        "verb": "GET",
+        "endpoint": "/api/addresses/{id}",
+        "verb_endpoint": "GET /api/addresses/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 16,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:01",
+            "request_verb": "GET",
+            "request_uri": "/api/addresses/7",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 43",
+                "ETag: W/\"2b-UBDcR0E0ms1Y6Rh4rT9Q4+/N3/8\"",
+                "Date: Sat, 21 Nov 2026 20:57:01 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":7,\"ownerId\":2,\"data\":\"bob addresses\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "c2befbb0bfdeee8b740be6238dd5fb6a39fa80a3_1": {
+        "verb": "GET",
+        "endpoint": "/api/transactions/{id}",
+        "verb_endpoint": "GET /api/transactions/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 17,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:02",
+            "request_verb": "GET",
+            "request_uri": "/api/transactions/15",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 47",
+                "ETag: W/\"2f-y6Es3MIpy0H8FJQPhfFnqgtVh0g\"",
+                "Date: Sat, 21 Nov 2026 20:57:02 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":15,\"ownerId\":2,\"data\":\"bob transactions\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "c4a0e16200a476d41759d7a12cc9a542e0e0245e_1": {
+        "verb": "POST",
+        "endpoint": "/api/login",
+        "verb_endpoint": "POST /api/login",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "401",
+        "status_text": "Unauthorized",
+        "error_message": "{\"error\":\"bad credentials\"}",
+        "request_order": 18,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:02",
+            "request_verb": "POST",
+            "request_uri": "/api/login",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "Content-Type: application/json",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": "{\n    \"username\":\"fuzzstring\",\n    \"password\":\"fuzzstring\"}\r\n",
+            "response_status_code": "401",
+            "response_status_text": "Unauthorized",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 27",
+                "ETag: W/\"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo\"",
+                "Date: Sat, 21 Nov 2026 20:57:02 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"bad credentials\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "c4a0e16200a476d41759d7a12cc9a542e0e0245e_2": {
+        "verb": "POST",
+        "endpoint": "/api/login",
+        "verb_endpoint": "POST /api/login",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "401",
+        "status_text": "Unauthorized",
+        "error_message": "{\"error\":\"bad credentials\"}",
+        "request_order": 18,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:03",
+            "request_verb": "POST",
+            "request_uri": "/api/login",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "Content-Type: application/json",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": "{\"username\":\"fuzzstring\",\"password\":\"fuzzstring\"}",
+            "response_status_code": "401",
+            "response_status_text": "Unauthorized",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 27",
+                "ETag: W/\"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo\"",
+                "Date: Sat, 21 Nov 2026 20:57:03 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"bad credentials\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "cbdd8f1e7aa6893c61f8306c43a771fdabf6ae8c_1": {
+        "verb": "GET",
+        "endpoint": "/api/tasks/{id}",
+        "verb_endpoint": "GET /api/tasks/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 19,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:03",
+            "request_verb": "GET",
+            "request_uri": "/api/tasks/4",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 39",
+                "ETag: W/\"27-FgSzWF+UiHhHwVHKdb6xs7fKaBk\"",
+                "Date: Sat, 21 Nov 2026 20:57:03 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":4,\"ownerId\":2,\"data\":\"bob tasks\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "d6e0fa31b9e8a6f8c7471892896c5604dfae3af8_1": {
+        "verb": "GET",
+        "endpoint": "/api/contacts/{id}",
+        "verb_endpoint": "GET /api/contacts/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 20,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:04",
+            "request_verb": "GET",
+            "request_uri": "/api/contacts/2",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-ROhK52tYJy6pgE0bum6L/WLP1CE\"",
+                "Date: Sat, 21 Nov 2026 20:57:03 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":2,\"ownerId\":2,\"data\":\"bob contacts\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "e77980c8bf544ab2dd96717a87236b2744980a29_1": {
+        "verb": "GET",
+        "endpoint": "/api/invoices/{id}",
+        "verb_endpoint": "GET /api/invoices/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 21,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:04",
+            "request_verb": "GET",
+            "request_uri": "/api/invoices/3",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-GvSu0I2YqLsdMETvkTEEPPJlQAs\"",
+                "Date: Sat, 21 Nov 2026 20:57:04 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":3,\"ownerId\":2,\"data\":\"bob invoices\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f34e501f35ea401c67ea6df0216d7c5128448b6a_1": {
+        "verb": "GET",
+        "endpoint": "/api/carts/{id}",
+        "verb_endpoint": "GET /api/carts/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 22,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:05",
+            "request_verb": "GET",
+            "request_uri": "/api/carts/12",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 40",
+                "ETag: W/\"28-s8FdRAVQZKf7TqhYrkzdvK5UcdI\"",
+                "Date: Sat, 21 Nov 2026 20:57:05 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":12,\"ownerId\":2,\"data\":\"bob carts\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f42e56bc34c4c980d88831331d106848ad9ce576_1": {
+        "verb": "GET",
+        "endpoint": "/api/settings/{id}",
+        "verb_endpoint": "GET /api/settings/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 23,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:05",
+            "request_verb": "GET",
+            "request_uri": "/api/settings/6",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 42",
+                "ETag: W/\"2a-MovdFaqUYotX+DaJJfYWMJGBrqE\"",
+                "Date: Sat, 21 Nov 2026 20:57:05 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":6,\"ownerId\":2,\"data\":\"bob settings\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f741db21905331edbc7aee0072528ad5a402b3c0_1": {
+        "verb": "GET",
+        "endpoint": "/api/documents/{id}",
+        "verb_endpoint": "GET /api/documents/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 24,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:06",
+            "request_verb": "GET",
+            "request_uri": "/api/documents/5",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 43",
+                "ETag: W/\"2b-JBtt7ocuWUHa8n4KFRfMc1Mhq8M\"",
+                "Date: Sat, 21 Nov 2026 20:57:06 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":5,\"ownerId\":2,\"data\":\"bob documents\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f883c8cb8325b7a553cd9b06f9884226449df4c6_1": {
+        "verb": "GET",
+        "endpoint": "/api/comments/{id}",
+        "verb_endpoint": "GET /api/comments/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 25,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 20:57:06",
+            "request_verb": "GET",
+            "request_uri": "/api/comments/18",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 43",
+                "ETag: W/\"2b-jZCQyIH6mSndb5ZB/Z0TP1lYSGA\"",
+                "Date: Sat, 21 Nov 2026 20:57:06 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":18,\"ownerId\":2,\"data\":\"bob comments\"}"
+        },
+        "tracked_parameters": {}
+    }}

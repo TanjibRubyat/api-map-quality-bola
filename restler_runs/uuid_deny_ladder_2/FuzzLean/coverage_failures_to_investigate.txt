@@ -1,0 +1,410 @@
+This file contains the failing requests, ordered by the number of blocked dependent requests.
+To improve coverage, fix the failing requests in the order listed in this file.
+
+Note: some requests are labeled as 'sequence failure'.
+This means the request depends on another request that is failing intermittently.
+For example, a DELETE request for a resource may be skipped because the resource
+PUT request failed due to exceeding quota.  The same PUT request succeeded earlier (and may
+succeed later depending on the resource clean-up behavior in the service), so it is
+considered an intermittent failure.
+
+-----------------------------------------------
+Request: Get /api/notifications/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/notifications/64b7030d-bf00-4022-a494-8fccb041d329 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:26 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/notifications/c57113cb-79ac-4965-9be2-3780c831707e HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:26 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/reviews/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/reviews/7499c06b-a520-4510-a366-c31aa2c30dbc HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:27 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/reviews/05f75a55-251c-4b34-84c3-a033a91b261a HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:27 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/sessions/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/sessions/fc31af74-504e-4292-84da-419ac0cb60db HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:27 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/sessions/a575caed-9bfb-4ba1-a1da-cb1563aeed24 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:27 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/payments/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/payments/bc924830-e23f-4e0a-86f5-efc57e60674a HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:28 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/payments/22234d5b-27db-47e6-8e3c-608c6ddc05ec HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:28 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/wishlists/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/wishlists/ed882a49-6fa2-408c-b844-d177963237b2 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:28 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/wishlists/8cd886f2-d27c-44e3-b88d-90571f38e217 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:28 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/orders/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/orders/3d062ff1-4aee-48d2-9c8b-2a783801c22c HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:29 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/orders/b0288cf6-5688-4461-8a0e-7e3eefc7b285 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:29 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/events/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/events/97789148-82b9-46fc-bd3c-c04c7eac3b5f HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:30 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/events/f77878ff-c08c-4fc2-b7af-eeb9be5fd2f0 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:30 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/subscriptions/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/subscriptions/59f7701e-39c2-408b-91d9-46d4dfcd61fe HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:30 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/subscriptions/8175a2fd-b46c-49aa-9057-8df010b95831 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:30 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/files/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/files/54072cef-e72f-459b-9650-bb8e9b93ca47 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:31 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/files/f5d11905-0cc3-4de7-b226-a679232b01b1 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:31 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/profiles/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/profiles/883bf653-f47a-4d33-9e2b-bdfcda32e40b HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:31 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/profiles/f9059f83-22cc-44f3-9434-4a36f389caa3 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:31 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/messages/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/messages/dbcb6fcf-3426-4ced-8247-cffbd6b8a838 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:31 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/messages/4867eab3-3315-4390-ba8c-20a2f01d93a5 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:32 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/apikeys/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/apikeys/1055e837-37b4-487b-8e33-09b5936c68e2 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:32 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/apikeys/da75e434-22fa-4fb9-85ed-13785caaa051 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:32 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/tickets/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/tickets/d3bb0408-b7ff-4eec-9d91-3d5fdecf6edf HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:32 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/tickets/0f1ac9fa-88a7-424e-b7c5-5cb4129b7f0f HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:33 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/bookings/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/bookings/859d2b54-aa92-41b3-80dd-10e4876d00be HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:33 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/bookings/b70261e6-32c4-4cd5-9b92-b2c0405c21db HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:33 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/reports/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/reports/95d9623f-cfcf-4b3d-9454-b7be3ac67ab8 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:33 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/reports/7d30df5a-e840-48a2-a5cc-d98d06fe8514 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:33 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/addresses/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/addresses/9fe387fc-c190-474e-bb89-f1fe9a3e01f0 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:34 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/addresses/13ece8ca-6837-42e3-a162-c33f26512ebb HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:34 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/transactions/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/transactions/6c83ea2f-ec0c-4052-a603-f748ef8a7550 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:34 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/transactions/6e5b73bd-76e7-4c69-b360-5d4c4171190d HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:34 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Post /api/login
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> POST /api/login HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nContent-Type: application/json\r\nAUTHORIZATION TOKEN\r\n\r\n{\n    "username":"fuzzstring",\n    "password":"fuzzstring"}\r\n
+	< HTTP/1.1 401 Unauthorized\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 27\r\nETag: W/"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo"\r\nDate: Sat, 21 Nov 2026 21:01:35 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"bad credentials"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> POST /api/login HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nContent-Type: application/json\r\nAUTHORIZATION TOKEN\r\n\r\n{"username":"fuzzstring","password":"fuzzstring"}
+	< HTTP/1.1 401 Unauthorized\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 27\r\nETag: W/"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo"\r\nDate: Sat, 21 Nov 2026 21:01:35 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"bad credentials"}
+
+
+-----------------------------------------------
+Request: Get /api/tasks/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/tasks/a3ed1028-7076-4542-9971-63d3399edc1f HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:35 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/tasks/433409fb-3648-4cc8-86e6-064f9fa85ca8 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:35 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/contacts/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/contacts/00fddf0f-9dbc-4605-8af0-99028242a339 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:36 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/contacts/bd3776af-5697-4591-abe2-443d9fcca968 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:36 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/invoices/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/invoices/523c33c2-5ca4-40d8-b4ff-172f71ee43f7 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:36 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/invoices/e5367656-d20a-40cc-a6c7-f95371b8f818 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:36 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/carts/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/carts/6fd413fd-7e29-44fd-b09f-80660412902e HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:37 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/carts/832461a1-7b82-4c37-81a2-04dc82810b66 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:37 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/settings/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/settings/88e2e4d3-14ff-439b-8106-96ca63bf93f7 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:37 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/settings/fa970b08-9bc9-4071-af1a-6d07c5d78d80 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:37 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/documents/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/documents/838b370d-464c-4c1e-a305-e886df1319e4 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:37 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/documents/bb6dce00-d626-4173-970c-f2656425eac5 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:38 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+-----------------------------------------------
+Request: Get /api/comments/{id}
+Number of blocked dependent requests: 0
+
+	+++ Combination 1 +++:
+	Request sequence: 
+	> GET /api/comments/11a5786f-bb22-4fd0-9061-f9dacbcef43e HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:38 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+
+	+++ Combination 2 +++:
+	Request sequence: 
+	> GET /api/comments/fe2c37a6-4280-47b9-ab6e-bbcad92fe61e HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+	< HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/"15-3jlv4LtvSUoQruAmr3ef7Px06u0"\r\nDate: Sat, 21 Nov 2026 21:01:38 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"error":"not found"}
+
+

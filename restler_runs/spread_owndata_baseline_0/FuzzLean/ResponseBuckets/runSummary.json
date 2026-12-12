@@ -1,0 +1,11 @@
+{
+  "failedRequestsCount": 2,
+  "bugCount": 0,
+  "codeCounts": {
+    "401": 2
+  },
+  "errorBuckets": {
+    "(401, dfb2c900-69f4-4f9e-b5ef-4fd53d0661ab)": 1,
+    "(401, f391344f-d2b1-4b7d-833b-3b8689d9b66e)": 1
+  }
+}

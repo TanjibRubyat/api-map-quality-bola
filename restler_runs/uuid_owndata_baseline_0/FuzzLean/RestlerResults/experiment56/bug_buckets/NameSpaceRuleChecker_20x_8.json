@@ -1,0 +1,16 @@
+{
+    "status_code": "200",
+    "checker_name": "NameSpaceRuleChecker",
+    "reproducible": false,
+    "verb": "GET",
+    "endpoint": "/api/transactions/{id}",
+    "status_text": "OK",
+    "request_sequence": [
+        {
+            "producer_timing_delay": 0,
+            "max_async_wait_time": 0,
+            "replay_request": "GET /api/transactions/4c665c15-3c85-42b5-b7f8-8f2f3deff790 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+            "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 83\r\nETag: W/\"53-tL56OWS3Cuj1O8BY0Ob7L8w/8tg\"\r\nDate: Sat, 21 Nov 2026 21:02:43 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":\"fdc2092d-1403-02bb-3d0d-7cbdf50cc669\",\"ownerId\":2,\"data\":\"bob transactions\"}"
+        }
+    ]
+}

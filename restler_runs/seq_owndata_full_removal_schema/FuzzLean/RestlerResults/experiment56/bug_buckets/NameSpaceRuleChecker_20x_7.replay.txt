@@ -1,0 +1,21 @@
+################################################################################
+ NameSpaceRuleChecker_20x
+
+ Hash: NameSpaceRuleChecker_20x_1283c72a6aa2403a90c73408d102d44498b3983c
+
+ To attempt to reproduce this bug using restler, run restler with the command
+ line option of --replay_log <path_to_this_log>.
+ If an authentication token is required, you must also specify the token_refresh_cmd.
+
+ This log may contain specific values for IDs or names that were generated
+ during fuzzing, using the fuzzing dictionary. Such names will be re-played
+ without modification. You must update the replay log manually with any changes
+ required to execute the requests in your environment (for example, replacing
+ pre-created account, subscription, or other resource IDs, as needed).
+################################################################################
+
+-> GET /api/me HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 346\r\nETag: W/"15a-CyPV29BsnslBwqig7IYKLgzOTsk"\r\nDate: Sat, 21 Nov 2026 20:50:31 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"username":"bob","owns":{"orders":2,"invoices":2,"messages":2,"documents":2,"payments":2,"addresses":2,"tickets":2,"bookings":2,"reviews":2,"notifications":2,"carts":2,"wishlists":2,"subscriptions":2,"transactions":2,"reports":2,"files":2,"comments":2,"sessions":2,"apikeys":2,"contacts":2,"events":2,"tasks":2,"profiles":2,"settings":2}}'
+

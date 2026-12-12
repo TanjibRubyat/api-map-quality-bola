@@ -1,0 +1,21 @@
+################################################################################
+ NameSpaceRuleChecker_20x
+
+ Hash: NameSpaceRuleChecker_20x_1283c72a6aa2403a90c73408d102d44498b3983c
+
+ To attempt to reproduce this bug using restler, run restler with the command
+ line option of --replay_log <path_to_this_log>.
+ If an authentication token is required, you must also specify the token_refresh_cmd.
+
+ This log may contain specific values for IDs or names that were generated
+ during fuzzing, using the fuzzing dictionary. Such names will be re-played
+ without modification. You must update the replay log manually with any changes
+ required to execute the requests in your environment (for example, replacing
+ pre-created account, subscription, or other resource IDs, as needed).
+################################################################################
+
+-> GET /api/me HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 1234\r\nETag: W/"4d2-2aockHqfJCihfSUgARzlJzQKfck"\r\nDate: Sat, 21 Nov 2026 21:02:36 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":2,"username":"bob","owns":{"orders":"a4e1dd3a-e3b3-06fd-581c-4d9e6df862ab","invoices":"02bd5f37-7db1-2b2e-9f16-84e96a4bfbab","messages":"7f134545-f560-72cc-bfb9-4804fba0ddca","documents":"d631f2cd-7d5b-ffce-5c35-abf92587c8c3","payments":"3882cbc8-cc93-24bf-4d42-57865f0d2393","addresses":"3ce64712-e831-617c-3a06-1fb81c2f7536","tickets":"97564f7f-5946-59a7-28f8-24f6124389ab","bookings":"9aac39bc-56ee-38d2-6bd3-1293963ee0ba","reviews":"abc6d868-361b-f842-bcfd-229b32461a17","notifications":"53ccefca-92b2-f7c5-c9f2-63110edcf063","carts":"6f22731f-b0a2-ef92-f08b-510ffd45ccda","wishlists":"e0ae022c-d3fa-9ffe-ecb7-85d36dc65033","subscriptions":"77fba2fb-aa54-f850-637c-fcaf82dcd87c","transactions":"fdc2092d-1403-02bb-3d0d-7cbdf50cc669","reports":"03fe4228-7046-3341-9024-ac566f826292","files":"363a470e-1e6f-2d06-e7de-4895fe9e773d","comments":"c29380d1-4b8d-8e85-1e34-fa166c6512ec","sessions":"b1e08795-c459-e59c-72e6-307b9028bdb2","apikeys":"84eebfdf-4309-5a6b-9c7b-cb7a2b05af77","contacts":"6582a178-c761-5b8e-40ae-764ffc914696","events":"a423da9e-5b51-53b9-f73c-4a6703b93791","tasks":"2893fc4d-4efe-3efe-0b8f-27321e6fbb97","profiles":"56283664-231d-b2c2-ac41-d0757b775cd5","settings":"8f3429d0-3597-27ee-62fc-188a52fed176"}}'
+

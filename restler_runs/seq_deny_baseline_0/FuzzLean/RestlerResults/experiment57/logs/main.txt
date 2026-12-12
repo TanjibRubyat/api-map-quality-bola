@@ -1,0 +1,614 @@
+Random seed: 12345
+Setting fuzzing schemes: directed-smoke-test
+2026-11-21 20:46:43.070: Going to fuzz a set with 26 requests
+2026-11-21 20:46:43.070: Request-0: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-1: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-2: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-3: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-4: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-5: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-6: Value Combinations: 2
+2026-11-21 20:46:43.070: Request-7: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-8: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-9: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-10: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-11: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-12: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-13: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-14: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-15: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-16: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-17: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-18: Value Combinations: 2
+2026-11-21 20:46:43.070: Request-19: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-20: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-21: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-22: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-23: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-24: Value Combinations: 4
+2026-11-21 20:46:43.070: Request-25: Value Combinations: 4
+2026-11-21 20:46:43.070: Avg. Value Combinations per Request: 3.8461538461538463
+2026-11-21 20:46:43.070: Median Value Combinations per Request: 4.0
+2026-11-21 20:46:43.070: Min Value Combinations per Request: 2
+2026-11-21 20:46:43.070: Max Value Combinations per Request: 4
+2026-11-21 20:46:43.070: Total dependencies: 0
+
+2026-11-21 20:46:43.145: Generation: 1 / Sequences Collection Size: 26 
+(After directed-smoke-test Extend)
+
+Rendering request 0 from scratch
+
+2026-11-21 20:46:43.480: Request 0
+2026-11-21 20:46:43.480: Endpoint - /api/notifications/{id}
+2026-11-21 20:46:43.480: Hex Def - 1715daf0651a75b28da157c74071898be4a8118e
+2026-11-21 20:46:43.480: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:43.490: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'notifications'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 1 from scratch
+
+2026-11-21 20:46:43.872: Request 1
+2026-11-21 20:46:43.872: Endpoint - /api/reviews/{id}
+2026-11-21 20:46:43.872: Hex Def - 1814887500003af02bc7ada4b98f987fcfa4afbe
+2026-11-21 20:46:43.872: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:43.878: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'reviews'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 2 from scratch
+
+2026-11-21 20:46:44.266: Request 2
+2026-11-21 20:46:44.266: Endpoint - /api/sessions/{id}
+2026-11-21 20:46:44.266: Hex Def - 1c06b0a944ad98e32c96d113835bf6e3694b189b
+2026-11-21 20:46:44.266: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:44.277: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'sessions'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 3 from scratch
+
+2026-11-21 20:46:44.701: Request 3
+2026-11-21 20:46:44.701: Endpoint - /api/payments/{id}
+2026-11-21 20:46:44.701: Hex Def - 27ba89b3d20eb1f029f062b20f1eadb287ede2d3
+2026-11-21 20:46:44.701: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:44.710: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'payments'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 4 from scratch
+
+2026-11-21 20:46:45.106: Request 4
+2026-11-21 20:46:45.106: Endpoint - /api/wishlists/{id}
+2026-11-21 20:46:45.106: Hex Def - 297cc1c81f7eb2c8713409714b1255a1998133d6
+2026-11-21 20:46:45.106: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:45.117: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'wishlists'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 5 from scratch
+
+2026-11-21 20:46:45.696: Request 5
+2026-11-21 20:46:45.696: Endpoint - /api/orders/{id}
+2026-11-21 20:46:45.696: Hex Def - 2a40e133754bbc20fd598bf1244b489446ac7332
+2026-11-21 20:46:45.696: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:45.705: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'orders'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 6 from scratch
+
+2026-11-21 20:46:46.347: Request 6
+2026-11-21 20:46:46.347: Endpoint - /api/me
+2026-11-21 20:46:46.347: Hex Def - 31ab9defb5b6a2ae5b8702e43202d2ce985ced42
+2026-11-21 20:46:46.347: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:46.357: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'me'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 7 from scratch
+
+2026-11-21 20:46:46.919: Request 7
+2026-11-21 20:46:46.919: Endpoint - /api/events/{id}
+2026-11-21 20:46:46.919: Hex Def - 36442e264e9f86a4d53259d4a7e817399b0e16ca
+2026-11-21 20:46:46.919: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:46.929: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'events'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 8 from scratch
+
+2026-11-21 20:46:47.451: Request 8
+2026-11-21 20:46:47.451: Endpoint - /api/subscriptions/{id}
+2026-11-21 20:46:47.451: Hex Def - 365e1f06d091f398322ef31bf7ad36b2261d3833
+2026-11-21 20:46:47.451: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:47.460: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'subscriptions'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 9 from scratch
+
+2026-11-21 20:46:47.846: Request 9
+2026-11-21 20:46:47.846: Endpoint - /api/files/{id}
+2026-11-21 20:46:47.846: Hex Def - 4b29da29e6b107944a9d13a00e429cac67ac22ac
+2026-11-21 20:46:47.846: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:47.855: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'files'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 10 from scratch
+
+2026-11-21 20:46:48.369: Request 10
+2026-11-21 20:46:48.369: Endpoint - /api/profiles/{id}
+2026-11-21 20:46:48.369: Hex Def - 640d0cc5f1c16a6cc016823bcf1c43104fed7173
+2026-11-21 20:46:48.369: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:48.378: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'profiles'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 11 from scratch
+
+2026-11-21 20:46:48.897: Request 11
+2026-11-21 20:46:48.897: Endpoint - /api/messages/{id}
+2026-11-21 20:46:48.897: Hex Def - 704113f020cd15bced85a3d07246c095e7cba4b8
+2026-11-21 20:46:48.897: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:48.909: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'messages'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 12 from scratch
+
+2026-11-21 20:46:49.436: Request 12
+2026-11-21 20:46:49.437: Endpoint - /api/apikeys/{id}
+2026-11-21 20:46:49.437: Hex Def - 80811cea8616b60ad7f82b3c472c543626a00910
+2026-11-21 20:46:49.437: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:49.450: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'apikeys'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 13 from scratch
+
+2026-11-21 20:46:49.984: Request 13
+2026-11-21 20:46:49.985: Endpoint - /api/tickets/{id}
+2026-11-21 20:46:49.985: Hex Def - 8b42a5e73a06fc608775c138c4eba86f7a1eb111
+2026-11-21 20:46:49.985: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:49.994: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'tickets'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 14 from scratch
+
+2026-11-21 20:46:50.411: Request 14
+2026-11-21 20:46:50.411: Endpoint - /api/bookings/{id}
+2026-11-21 20:46:50.411: Hex Def - 8d1170bb82d3030aeed1d03c6599ef764f475c8b
+2026-11-21 20:46:50.411: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:50.419: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'bookings'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 15 from scratch
+
+2026-11-21 20:46:50.880: Request 15
+2026-11-21 20:46:50.880: Endpoint - /api/reports/{id}
+2026-11-21 20:46:50.880: Hex Def - 905a2f0cb6f937e1f6d4ee39bb365a895a128468
+2026-11-21 20:46:50.880: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:50.888: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'reports'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 16 from scratch
+
+2026-11-21 20:46:51.286: Request 16
+2026-11-21 20:46:51.286: Endpoint - /api/addresses/{id}
+2026-11-21 20:46:51.286: Hex Def - 9968fe58c6ebf6a94212e8f9b43922774541bda6
+2026-11-21 20:46:51.286: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:51.296: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'addresses'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 17 from scratch
+
+2026-11-21 20:46:51.666: Request 17
+2026-11-21 20:46:51.666: Endpoint - /api/transactions/{id}
+2026-11-21 20:46:51.666: Hex Def - c2befbb0bfdeee8b740be6238dd5fb6a39fa80a3
+2026-11-21 20:46:51.666: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:51.675: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'transactions'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 18 from scratch
+
+2026-11-21 20:46:52.111: Request 18
+2026-11-21 20:46:52.111: Endpoint - /api/login
+2026-11-21 20:46:52.111: Hex Def - c4a0e16200a476d41759d7a12cc9a542e0e0245e
+2026-11-21 20:46:52.111: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:52.120: Rendering INVALID
+		- restler_static_string: 'POST '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'login'
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		- restler_static_string: 'Content-Type: '
+		- restler_static_string: 'application/json'
+		- restler_static_string: '\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+		- restler_static_string: '{'
+		- restler_static_string: '\n    "username":'
+		- restler_fuzzable_string: '"fuzzstring"'
+		- restler_static_string: ',\n    "password":'
+		- restler_fuzzable_string: '"fuzzstring"'
+		- restler_static_string: '}'
+		- restler_static_string: '\r\n'
+
+Rendering request 19 from scratch
+
+2026-11-21 20:46:52.517: Request 19
+2026-11-21 20:46:52.517: Endpoint - /api/tasks/{id}
+2026-11-21 20:46:52.517: Hex Def - cbdd8f1e7aa6893c61f8306c43a771fdabf6ae8c
+2026-11-21 20:46:52.517: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:52.527: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'tasks'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 20 from scratch
+
+2026-11-21 20:46:52.966: Request 20
+2026-11-21 20:46:52.966: Endpoint - /api/contacts/{id}
+2026-11-21 20:46:52.966: Hex Def - d6e0fa31b9e8a6f8c7471892896c5604dfae3af8
+2026-11-21 20:46:52.966: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:52.974: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'contacts'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 21 from scratch
+
+2026-11-21 20:46:53.322: Request 21
+2026-11-21 20:46:53.322: Endpoint - /api/invoices/{id}
+2026-11-21 20:46:53.322: Hex Def - e77980c8bf544ab2dd96717a87236b2744980a29
+2026-11-21 20:46:53.322: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:53.331: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'invoices'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 22 from scratch
+
+2026-11-21 20:46:53.830: Request 22
+2026-11-21 20:46:53.830: Endpoint - /api/carts/{id}
+2026-11-21 20:46:53.830: Hex Def - f34e501f35ea401c67ea6df0216d7c5128448b6a
+2026-11-21 20:46:53.830: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:53.841: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'carts'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 23 from scratch
+
+2026-11-21 20:46:54.245: Request 23
+2026-11-21 20:46:54.245: Endpoint - /api/settings/{id}
+2026-11-21 20:46:54.245: Hex Def - f42e56bc34c4c980d88831331d106848ad9ce576
+2026-11-21 20:46:54.245: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:54.256: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'settings'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 24 from scratch
+
+2026-11-21 20:46:54.608: Request 24
+2026-11-21 20:46:54.608: Endpoint - /api/documents/{id}
+2026-11-21 20:46:54.608: Hex Def - f741db21905331edbc7aee0072528ad5a402b3c0
+2026-11-21 20:46:54.608: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:54.617: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'documents'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+Rendering request 25 from scratch
+
+2026-11-21 20:46:55.088: Request 25
+2026-11-21 20:46:55.088: Endpoint - /api/comments/{id}
+2026-11-21 20:46:55.088: Hex Def - f883c8cb8325b7a553cd9b06f9884226449df4c6
+2026-11-21 20:46:55.088: Sequence length that satisfies dependencies: 1
+2026-11-21 20:46:55.096: Rendering VALID
+		- restler_static_string: 'GET '
+		- restler_static_string: ''
+		- restler_static_string: '/'
+		- restler_static_string: 'api'
+		- restler_static_string: '/'
+		- restler_static_string: 'comments'
+		- restler_static_string: '/'
+		+ restler_fuzzable_int: ['2', '1']
+		- restler_static_string: ' HTTP/1.1\r\n'
+		- restler_static_string: 'Accept: application/json\r\n'
+		- restler_static_string: 'Host: host.docker.internal\r\n'
+		+ restler_refreshable_authentication_token: ['token_auth_method', 'token_refresh_interval', 'token_refresh_cmd']
+		- restler_static_string: '\r\n'
+
+2026-11-21 20:46:55.124: Generation: 1 / Sequences Collection Size: 25 
+(After directed-smoke-test Render)
+
+2026-11-21 20:46:55.135: Final Swagger spec coverage: 25 / 26
+2026-11-21 20:46:55.135: Rendered requests: 26 / 26
+2026-11-21 20:46:55.135: Rendered requests with "valid" status codes: 25 / 26
+2026-11-21 20:46:55.135: Num fully valid requests (no resource creation failures): 25
+2026-11-21 20:46:55.135: Num requests not rendered due to invalid sequence re-renders: 0
+2026-11-21 20:46:55.135: Num invalid requests caused by failed resource creations: 0
+2026-11-21 20:46:55.135: Total Creations of Dyn Objects: 0
+2026-11-21 20:46:55.135: Total Requests Sent: {'gc': 0, 'main_driver': 27, 'NameSpaceRuleChecker': 25}
+2026-11-21 20:46:55.135: Bug Buckets: {'NameSpaceRuleChecker_20x': 13}
+
+Testing completed -- below are the final stats:
+
+2026-11-21 20:46:55.268: Final Swagger spec coverage: 25 / 26
+2026-11-21 20:46:55.268: Rendered requests: 26 / 26
+2026-11-21 20:46:55.268: Rendered requests with "valid" status codes: 25 / 26
+2026-11-21 20:46:55.268: Num fully valid requests (no resource creation failures): 25
+2026-11-21 20:46:55.268: Num requests not rendered due to invalid sequence re-renders: 0
+2026-11-21 20:46:55.268: Num invalid requests caused by failed resource creations: 0
+2026-11-21 20:46:55.268: Total Creations of Dyn Objects: 0
+2026-11-21 20:46:55.268: Total Requests Sent: {'gc': 0, 'main_driver': 27, 'NameSpaceRuleChecker': 25}
+2026-11-21 20:46:55.268: Bug Buckets: {'NameSpaceRuleChecker_20x': 13}

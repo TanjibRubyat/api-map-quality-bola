@@ -1,0 +1,16 @@
+{
+    "status_code": "200",
+    "checker_name": "NameSpaceRuleChecker",
+    "reproducible": false,
+    "verb": "GET",
+    "endpoint": "/api/payments/{id}",
+    "status_text": "OK",
+    "request_sequence": [
+        {
+            "producer_timing_delay": 0,
+            "max_async_wait_time": 0,
+            "replay_request": "GET /api/payments/6 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+            "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/\"2a-obDgWrpduChJsh4IFVkFLZVs3MQ\"\r\nDate: Sat, 21 Nov 2026 20:54:06 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":6,\"ownerId\":2,\"data\":\"bob payments\"}"
+        }
+    ]
+}

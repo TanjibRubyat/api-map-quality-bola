@@ -1,0 +1,21 @@
+################################################################################
+ NameSpaceRuleChecker_20x
+
+ Hash: NameSpaceRuleChecker_20x_99c9eaae49aae977876d8d0d5d019a695719d866
+
+ To attempt to reproduce this bug using restler, run restler with the command
+ line option of --replay_log <path_to_this_log>.
+ If an authentication token is required, you must also specify the token_refresh_cmd.
+
+ This log may contain specific values for IDs or names that were generated
+ during fuzzing, using the fuzzing dictionary. Such names will be re-played
+ without modification. You must update the replay log manually with any changes
+ required to execute the requests in your environment (for example, replacing
+ pre-created account, subscription, or other resource IDs, as needed).
+################################################################################
+
+-> GET /api/tasks/efcc6508-d72f-4bad-84ff-062e8baf7f7f HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n
+! producer_timing_delay 0
+! max_async_wait_time 0
+PREVIOUS RESPONSE: 'HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 76\r\nETag: W/"4c-SBjOgGJjPbTf5Hqm0/dfVYvIvNs"\r\nDate: Sat, 21 Nov 2026 21:05:24 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{"id":"2893fc4d-4efe-3efe-0b8f-27321e6fbb97","ownerId":2,"data":"bob tasks"}'
+

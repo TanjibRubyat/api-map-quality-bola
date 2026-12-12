@@ -1,0 +1,300 @@
+{
+  "401": {
+    "464fd916-318f-4112-9883-4cd7e999527a": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "POST",
+            "path": "/api/login",
+            "query": "",
+            "body": "{\"username\":\"fuzzstring\",\"password\":\"fuzzstring\"}"
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 401,
+            "codeDescription": "Unauthorized",
+            "content": "{\"error\":\"bad credentials\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "86ea0add-0ce5-40e5-b8a9-06b5dfe15317": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "POST",
+            "path": "/api/login",
+            "query": "",
+            "body": "{\n    \"username\":\"fuzzstring\",\n    \"password\":\"fuzzstring\"}\r\n"
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 401,
+            "codeDescription": "Unauthorized",
+            "content": "{\"error\":\"bad credentials\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ]
+  },
+  "403": {
+    "0751ccf4-00cf-474e-bd9a-b6acdd3760ea": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/addresses/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "0937d77c-fc41-4f71-aea3-cc659e9c840f": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/bookings/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "13ea0fd7-98b4-467b-b6a4-f68b9c9224be": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/settings/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "23d0e02d-65b2-4a7f-927a-5db271cc13ea": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/contacts/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "421ce351-0946-4c59-b0b7-01148e90e875": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/documents/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "718099c2-dd0b-44e2-b926-8d1d3232c2ae": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/tasks/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "83b089ea-353b-43d2-9689-29dc02092cde": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/sessions/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "9961ed0f-4d7d-4ec1-adbb-3915077d6682": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/invoices/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "9dece9ae-83d5-42b2-a90a-4abeb2874b3e": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/wishlists/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "9e0b847d-d682-46c5-9ffc-07f2f74c510c": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/files/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "a3822f74-5eaf-45fc-a465-d08066649526": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/notifications/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "c44b1aeb-787b-428e-ad24-7c651ffeefa1": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/transactions/2",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 403,
+            "codeDescription": "Forbidden",
+            "content": "{\"error\":\"forbidden\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ]
+  }
+}

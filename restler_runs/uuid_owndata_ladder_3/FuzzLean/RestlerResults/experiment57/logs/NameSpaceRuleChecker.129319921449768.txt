@@ -1,0 +1,234 @@
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/notifications/fa1b1989-3a2d-4b26-95b7-4f6219b59e12 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/notifications/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/sessions/7fe3dd77-f0c4-44a2-8867-867ef5000c47 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/sessions/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/wishlists/7d1f214e-eb21-4132-8c62-fd5345e1c3aa HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/wishlists/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/me HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/me
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/files/d76d55d7-68d7-4e0b-84b1-7b949044b467 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/files/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/bookings/06302849-0587-41f4-b473-7ed42c79536f HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/bookings/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/addresses/e91605cf-161b-4465-ab47-a4e5d69a03c0 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/addresses/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/transactions/fdb661fa-9e90-4189-853d-05b2740a6276 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/transactions/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/tasks/c2c37a4d-e0ff-41ac-b6fc-2d540295cda8 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/tasks/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/contacts/c7bb1b68-da31-4351-882c-de13a1588f0e HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/contacts/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/invoices/0a008690-231c-422c-8daa-b217bba8a6d6 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/invoices/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/settings/3e4589e6-89ed-4644-b189-e3ab1eeaef94 HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/settings/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/documents/eeb29c89-9977-49d0-8834-2826851ac91d HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/documents/566048da-ed19-4cd3-8e0a-b7e0e1ec4d72
+Hijacked values: {}

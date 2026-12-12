@@ -1,0 +1,1056 @@
+{
+  "401": {
+    "ec3a5141-8877-4227-aff5-0c9a979723fa": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "POST",
+            "path": "/api/login",
+            "query": "",
+            "body": "{\"username\":\"fuzzstring\",\"password\":\"fuzzstring\"}"
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 401,
+            "codeDescription": "Unauthorized",
+            "content": "{\"error\":\"bad credentials\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "f5dc25ad-ae1e-4cc0-8b90-f5d07aff36ae": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "POST",
+            "path": "/api/login",
+            "query": "",
+            "body": "{\n    \"username\":\"fuzzstring\",\n    \"password\":\"fuzzstring\"}\r\n"
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 401,
+            "codeDescription": "Unauthorized",
+            "content": "{\"error\":\"bad credentials\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ]
+  },
+  "404": {
+    "0ab8e2a3-9f2a-49a9-af6d-28055776c94b": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/payments/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "0fc79ea1-1d7d-48fe-aaaa-87b907805946": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/carts/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "18516444-c3ae-4e88-89ba-176b9ca7e496": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/carts/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "1f1c62ef-89b4-43ee-aaef-5d7c235931db": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/notifications/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "2348d036-af9d-4276-8124-dc7901c29c5e": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/tickets/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "257c891f-4da3-4717-a7a9-2d62f6a82b37": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/profiles/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "2851d883-bd85-4510-8b74-d431c57c6782": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/comments/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "304562a0-26b7-4ec5-981a-dd4ff1c02a2b": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/comments/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "3100b90f-a437-4c55-87b8-aeaf2c474b6c": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/apikeys/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "31c486af-0282-405b-9453-1174bbea9017": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/invoices/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "37da8fff-00ff-49f3-82be-83d022bbb0a5": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/messages/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "3ce3e300-3810-4391-9578-432a5af8c2ee": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/reviews/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "3fade410-98cb-4c31-83db-e000ec937f17": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/tickets/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "529e9783-323e-410b-a378-88ef4387c3f8": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/notifications/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "55015459-d1c9-4f11-9cc2-451ccc3d591e": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/tasks/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "6266e5c3-49bc-452e-910e-e1bf1ee1ae3e": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/settings/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "667008fb-0fd5-430e-8762-49ce0c961161": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/orders/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "6ca583d3-fc0a-4ab6-9325-d0014cb673d2": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/transactions/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "6cb31d53-8794-45c6-ae50-0319baad2b62": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/transactions/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "75e83585-d4be-4f16-8763-13ec08a73277": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/bookings/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "77b18b72-f906-472f-8694-0bacc3eb848a": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/sessions/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "7f88f177-021c-422b-b18c-b32664110410": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/contacts/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "85f8f406-c001-4f45-8fc1-3b1c632a3d2d": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/profiles/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "8f85d9c8-e456-4bd4-b6ef-07e352f18fec": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/addresses/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "911f31a8-95be-4714-a714-9e10d59871b7": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/subscriptions/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "9761b554-3466-427d-aff3-47e384bfd0d6": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/addresses/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "9dca18a4-2158-4207-a846-2cef895fa841": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/reports/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "9e23b90f-f057-4e2a-9c99-a940cc9a7677": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/bookings/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "a2897b7c-9d07-4497-80de-b90cff830a12": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/reviews/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "a320443e-6153-494b-8f44-714ed085f6a6": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/events/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "a7bee9a8-96aa-4f80-a63c-ede6f5d57580": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/wishlists/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "ac312469-0443-481f-a3d1-58043e60af31": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/documents/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "af237fef-b818-4067-bb0e-8248906f8d58": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/events/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "bb623a5d-bd88-4f44-9b81-8ef06814aa6c": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/apikeys/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "bc178ea3-d7f7-4593-bc4c-70b7d61ee78d": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/sessions/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "bd2b55cc-19bc-48d7-acf5-c283a5e3772d": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/subscriptions/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "bdef7b43-f40f-4017-9a02-2b2d02537933": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/reports/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "c3e55193-1fef-4d77-b27f-ee7490bdd69b": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/files/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "ceaa7c4d-90e8-48a4-b053-ef886b5bf260": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/messages/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "d36e9858-6851-4746-8633-e125e929791d": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/wishlists/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "d48f6246-63ec-4ac6-a686-f961ba28d17c": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/payments/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "d7253b4d-4464-4495-bf53-db79ecb4341e": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/invoices/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "d74616cf-7051-45f3-874b-f15b326da9ab": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/files/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "df273f74-99bd-4a1a-9c7d-c7a976ce302c": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/contacts/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "f1cd8289-129f-48a9-8ece-f016f86037fb": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/documents/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "f5b3e0cd-159c-44d9-b682-5c3adaff81c5": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/tasks/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "f9fa087d-3d0a-468f-b25c-98f7865fd137": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/settings/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ],
+    "fe231ac7-df87-4a23-b1e2-43353f56986a": [
+      {
+        "request": {
+          "RequestData": {
+            "method": "GET",
+            "path": "/api/orders/_UUID_ABSTRACTED_",
+            "query": "",
+            "body": ""
+          }
+        },
+        "response": {
+          "ResponseData": {
+            "code": 404,
+            "codeDescription": "Not Found",
+            "content": "{\"error\":\"not found\"}",
+            "isFailure": true,
+            "isBug": false
+          }
+        }
+      }
+    ]
+  }
+}

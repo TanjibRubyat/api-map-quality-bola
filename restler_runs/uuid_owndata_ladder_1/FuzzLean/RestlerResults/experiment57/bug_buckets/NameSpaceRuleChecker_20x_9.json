@@ -1,0 +1,16 @@
+{
+    "status_code": "200",
+    "checker_name": "NameSpaceRuleChecker",
+    "reproducible": false,
+    "verb": "GET",
+    "endpoint": "/api/tasks/{id}",
+    "status_text": "OK",
+    "request_sequence": [
+        {
+            "producer_timing_delay": 0,
+            "max_async_wait_time": 0,
+            "replay_request": "GET /api/tasks/43d250de-47a7-4ae3-9c96-aec8a37e80b4 HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+            "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 76\r\nETag: W/\"4c-SBjOgGJjPbTf5Hqm0/dfVYvIvNs\"\r\nDate: Sat, 21 Nov 2026 21:04:41 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":\"2893fc4d-4efe-3efe-0b8f-27321e6fbb97\",\"ownerId\":2,\"data\":\"bob tasks\"}"
+        }
+    ]
+}

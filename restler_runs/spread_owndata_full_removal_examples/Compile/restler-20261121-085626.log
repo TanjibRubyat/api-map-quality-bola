@@ -1,0 +1,12 @@
+Restler Information: 0 : Starting task Compile...
+    DateTime=2026-11-21T20:56:26.7599551Z
+Restler Information: 0 : Launching 'dotnet "/RESTler/restler/../compiler/Restler.CompilerExe.dll" "/work/Compile/config.json"'
+    DateTime=2026-11-21T20:56:27.8674818Z
+Restler Information: 0 : Process execution terminated in 00:00:01.1725095 with exit code 0x0: 'dotnet "/RESTler/restler/../compiler/Restler.CompilerExe.dll" "/work/Compile/config.json"'
+    DateTime=2026-11-21T20:56:29.0454416Z
+Restler Information: 0 : (22) dotnet "/RESTler/restler/../compiler/Restler.CompilerExe.dll" "/work/Compile/config.json" exited with code: 0
+    DateTime=2026-11-21T20:56:29.0504752Z
+Restler Information: 0 : Task Compile succeeded.
+    DateTime=2026-11-21T20:56:29.1136873Z
+Restler Information: 0 : Collecting logs...
+    DateTime=2026-11-21T20:56:29.5400018Z

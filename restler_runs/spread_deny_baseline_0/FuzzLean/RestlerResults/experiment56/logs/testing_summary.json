@@ -1,0 +1,23 @@
+{
+    "final_spec_coverage": "25 / 26",
+    "rendered_requests": "26 / 26",
+    "rendered_requests_valid_status": "25 / 26",
+    "num_fully_valid": 25,
+    "num_sequence_failures": 0,
+    "num_invalid_by_failed_resource_creations": 0,
+    "total_object_creations": 0,
+    "total_requests_sent": {
+        "gc": 0,
+        "main_driver": 27,
+        "NameSpaceRuleChecker": 25
+    },
+    "bug_buckets": {
+        "NameSpaceRuleChecker_20x": 13
+    },
+    "reproducible_bug_buckets": {
+        "NameSpaceRuleChecker_20x": 0
+    },
+    "settings": {
+        "random_seed": 12345
+    }
+}

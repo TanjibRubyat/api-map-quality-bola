@@ -1,0 +1,18 @@
+
+                    The last request contains trigger_object: /api/
+                    The last request rendering is:
+GET /api/me HTTP/1.1
+Accept: application/json
+Host: host.docker.internal
+_OMITTED_AUTH_TOKEN_
+
+
+
+
+Re-rendering start of original sequence
+Re-rendering the last request with the attacker credentials.
+Hijack request rendering
+
+Suspect sequence: 200
+GET /api/me
+Hijacked values: {}

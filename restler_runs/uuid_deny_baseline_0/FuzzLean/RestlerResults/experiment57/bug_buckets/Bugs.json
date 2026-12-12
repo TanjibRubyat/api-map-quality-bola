@@ -1,0 +1,5 @@
+{"bugs":[{
+    "filepath": "NameSpaceRuleChecker_20x_1.json",
+    "reproducible": false,
+    "checker_name": "NameSpaceRuleChecker",
+    "error_code": "20x"}]}

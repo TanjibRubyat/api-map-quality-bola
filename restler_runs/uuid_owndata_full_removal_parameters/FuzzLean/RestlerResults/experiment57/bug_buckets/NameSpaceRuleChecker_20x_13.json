@@ -1,0 +1,16 @@
+{
+    "status_code": "200",
+    "checker_name": "NameSpaceRuleChecker",
+    "reproducible": false,
+    "verb": "GET",
+    "endpoint": "/api/documents/{id}",
+    "status_text": "OK",
+    "request_sequence": [
+        {
+            "producer_timing_delay": 0,
+            "max_async_wait_time": 0,
+            "replay_request": "GET /api/documents/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+            "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 80\r\nETag: W/\"50-zLCeOR8lW2BshTF2KUnkaCfQ0TQ\"\r\nDate: Sat, 21 Nov 2026 21:04:22 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":\"d631f2cd-7d5b-ffce-5c35-abf92587c8c3\",\"ownerId\":2,\"data\":\"bob documents\"}"
+        }
+    ]
+}

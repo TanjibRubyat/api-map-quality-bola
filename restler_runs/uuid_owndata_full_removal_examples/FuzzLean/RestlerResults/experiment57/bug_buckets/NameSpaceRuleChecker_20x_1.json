@@ -1,0 +1,16 @@
+{
+    "status_code": "200",
+    "checker_name": "NameSpaceRuleChecker",
+    "reproducible": false,
+    "verb": "GET",
+    "endpoint": "/api/notifications/{id}",
+    "status_text": "OK",
+    "request_sequence": [
+        {
+            "producer_timing_delay": 0,
+            "max_async_wait_time": 0,
+            "replay_request": "GET /api/notifications/bb979878-b497-4bb5-90ee-2559b45255ed HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+            "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 84\r\nETag: W/\"54-zACM2FVs+DGv7uexucUzyNHxCj0\"\r\nDate: Sat, 21 Nov 2026 21:02:57 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":\"53ccefca-92b2-f7c5-c9f2-63110edcf063\",\"ownerId\":2,\"data\":\"bob notifications\"}"
+        }
+    ]
+}

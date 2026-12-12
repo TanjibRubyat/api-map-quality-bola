@@ -1,0 +1,3 @@
+id_mode,safe_mode,analysis,dimension,level,tp,fp,recall,precision,coverage,flagged,error,seconds
+uuid,deny,baseline,,0,0,0,0.0,,1.0,,,19.5
+uuid,deny,full_removal,examples,1.0,0,0,0.0,,1.0,,,18.9

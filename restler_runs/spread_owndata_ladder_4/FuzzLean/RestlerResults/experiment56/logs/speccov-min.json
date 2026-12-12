@@ -1,0 +1,313 @@
+{
+    "1715daf0651a75b28da157c74071898be4a8118e_1": {
+        "verb": "GET",
+        "endpoint": "/api/notifications/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/notifications/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 48\r\nETag: W/\"30-SsyO3ojAyeXFfnGCySFWcN2u3is\"\r\nDate: Sat, 21 Nov 2026 20:59:06 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":11,\"ownerId\":2,\"data\":\"bob notifications\"}"
+    },
+    "1814887500003af02bc7ada4b98f987fcfa4afbe_1": {
+        "verb": "GET",
+        "endpoint": "/api/reviews/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/reviews/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:07 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "1814887500003af02bc7ada4b98f987fcfa4afbe_2": {
+        "verb": "GET",
+        "endpoint": "/api/reviews/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/reviews/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:07 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "1c06b0a944ad98e32c96d113835bf6e3694b189b_1": {
+        "verb": "GET",
+        "endpoint": "/api/sessions/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/sessions/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/\"2b-4mTE8N0IE4fRANuyimZ0M+5vYcI\"\r\nDate: Sat, 21 Nov 2026 20:59:07 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":19,\"ownerId\":2,\"data\":\"bob sessions\"}"
+    },
+    "27ba89b3d20eb1f029f062b20f1eadb287ede2d3_1": {
+        "verb": "GET",
+        "endpoint": "/api/payments/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/payments/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:08 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "27ba89b3d20eb1f029f062b20f1eadb287ede2d3_2": {
+        "verb": "GET",
+        "endpoint": "/api/payments/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/payments/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:08 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "297cc1c81f7eb2c8713409714b1255a1998133d6_1": {
+        "verb": "GET",
+        "endpoint": "/api/wishlists/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/wishlists/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 44\r\nETag: W/\"2c-fZHtBuC8gea9Zo2fZtGwuhtIOCY\"\r\nDate: Sat, 21 Nov 2026 20:59:08 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":13,\"ownerId\":2,\"data\":\"bob wishlists\"}"
+    },
+    "2a40e133754bbc20fd598bf1244b489446ac7332_1": {
+        "verb": "GET",
+        "endpoint": "/api/orders/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/orders/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:09 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "2a40e133754bbc20fd598bf1244b489446ac7332_2": {
+        "verb": "GET",
+        "endpoint": "/api/orders/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/orders/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:09 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "31ab9defb5b6a2ae5b8702e43202d2ce985ced42_1": {
+        "verb": "GET",
+        "endpoint": "/api/me",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/me HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 357\r\nETag: W/\"165-sEt/TU1od76hXknn0QuwOR1DN1k\"\r\nDate: Sat, 21 Nov 2026 20:59:09 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":2,\"username\":\"bob\",\"owns\":{\"orders\":2,\"invoices\":3,\"messages\":4,\"documents\":5,\"payments\":6,\"addresses\":7,\"tickets\":8,\"bookings\":9,\"reviews\":10,\"notifications\":11,\"carts\":12,\"wishlists\":13,\"subscriptions\":14,\"transactions\":15,\"reports\":16,\"files\":17,\"comments\":18,\"sessions\":19,\"apikeys\":20,\"contacts\":2,\"events\":3,\"tasks\":4,\"profiles\":5,\"settings\":6}}"
+    },
+    "36442e264e9f86a4d53259d4a7e817399b0e16ca_1": {
+        "verb": "GET",
+        "endpoint": "/api/events/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/events/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:10 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "36442e264e9f86a4d53259d4a7e817399b0e16ca_2": {
+        "verb": "GET",
+        "endpoint": "/api/events/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/events/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:10 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "365e1f06d091f398322ef31bf7ad36b2261d3833_1": {
+        "verb": "GET",
+        "endpoint": "/api/subscriptions/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/subscriptions/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:10 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "365e1f06d091f398322ef31bf7ad36b2261d3833_2": {
+        "verb": "GET",
+        "endpoint": "/api/subscriptions/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/subscriptions/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:11 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "4b29da29e6b107944a9d13a00e429cac67ac22ac_1": {
+        "verb": "GET",
+        "endpoint": "/api/files/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/files/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 40\r\nETag: W/\"28-MTJfl0kEZqBcSjwE251VIWnJGEA\"\r\nDate: Sat, 21 Nov 2026 20:59:11 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":17,\"ownerId\":2,\"data\":\"bob files\"}"
+    },
+    "640d0cc5f1c16a6cc016823bcf1c43104fed7173_1": {
+        "verb": "GET",
+        "endpoint": "/api/profiles/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/profiles/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "640d0cc5f1c16a6cc016823bcf1c43104fed7173_2": {
+        "verb": "GET",
+        "endpoint": "/api/profiles/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/profiles/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "704113f020cd15bced85a3d07246c095e7cba4b8_1": {
+        "verb": "GET",
+        "endpoint": "/api/messages/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/messages/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "704113f020cd15bced85a3d07246c095e7cba4b8_2": {
+        "verb": "GET",
+        "endpoint": "/api/messages/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/messages/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:12 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "80811cea8616b60ad7f82b3c472c543626a00910_1": {
+        "verb": "GET",
+        "endpoint": "/api/apikeys/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/apikeys/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "80811cea8616b60ad7f82b3c472c543626a00910_2": {
+        "verb": "GET",
+        "endpoint": "/api/apikeys/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/apikeys/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "8b42a5e73a06fc608775c138c4eba86f7a1eb111_1": {
+        "verb": "GET",
+        "endpoint": "/api/tickets/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/tickets/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "8b42a5e73a06fc608775c138c4eba86f7a1eb111_2": {
+        "verb": "GET",
+        "endpoint": "/api/tickets/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/tickets/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:13 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "8d1170bb82d3030aeed1d03c6599ef764f475c8b_1": {
+        "verb": "GET",
+        "endpoint": "/api/bookings/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/bookings/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/\"2a-DY/Tg15Qijdf9cIxPjfcpSPnmA4\"\r\nDate: Sat, 21 Nov 2026 20:59:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":9,\"ownerId\":2,\"data\":\"bob bookings\"}"
+    },
+    "905a2f0cb6f937e1f6d4ee39bb365a895a128468_1": {
+        "verb": "GET",
+        "endpoint": "/api/reports/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/reports/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "905a2f0cb6f937e1f6d4ee39bb365a895a128468_2": {
+        "verb": "GET",
+        "endpoint": "/api/reports/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/reports/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:14 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "9968fe58c6ebf6a94212e8f9b43922774541bda6_1": {
+        "verb": "GET",
+        "endpoint": "/api/addresses/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/addresses/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/\"2b-UBDcR0E0ms1Y6Rh4rT9Q4+/N3/8\"\r\nDate: Sat, 21 Nov 2026 20:59:15 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":7,\"ownerId\":2,\"data\":\"bob addresses\"}"
+    },
+    "c2befbb0bfdeee8b740be6238dd5fb6a39fa80a3_1": {
+        "verb": "GET",
+        "endpoint": "/api/transactions/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/transactions/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 47\r\nETag: W/\"2f-y6Es3MIpy0H8FJQPhfFnqgtVh0g\"\r\nDate: Sat, 21 Nov 2026 20:59:15 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":15,\"ownerId\":2,\"data\":\"bob transactions\"}"
+    },
+    "c4a0e16200a476d41759d7a12cc9a542e0e0245e_1": {
+        "verb": "POST",
+        "endpoint": "/api/login",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "POST /api/login HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nContent-Type: application/json\r\nAUTHORIZATION TOKEN\r\n\r\n{\n    \"username\":\"fuzzstring\",\n    \"password\":\"fuzzstring\"}\r\n",
+        "response": "HTTP/1.1 401 Unauthorized\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 27\r\nETag: W/\"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo\"\r\nDate: Sat, 21 Nov 2026 20:59:16 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"bad credentials\"}"
+    },
+    "c4a0e16200a476d41759d7a12cc9a542e0e0245e_2": {
+        "verb": "POST",
+        "endpoint": "/api/login",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "POST /api/login HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nContent-Type: application/json\r\nAUTHORIZATION TOKEN\r\n\r\n{\"username\":\"fuzzstring\",\"password\":\"fuzzstring\"}",
+        "response": "HTTP/1.1 401 Unauthorized\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 27\r\nETag: W/\"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo\"\r\nDate: Sat, 21 Nov 2026 20:59:16 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"bad credentials\"}"
+    },
+    "cbdd8f1e7aa6893c61f8306c43a771fdabf6ae8c_1": {
+        "verb": "GET",
+        "endpoint": "/api/tasks/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/tasks/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 39\r\nETag: W/\"27-FgSzWF+UiHhHwVHKdb6xs7fKaBk\"\r\nDate: Sat, 21 Nov 2026 20:59:16 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":4,\"ownerId\":2,\"data\":\"bob tasks\"}"
+    },
+    "d6e0fa31b9e8a6f8c7471892896c5604dfae3af8_1": {
+        "verb": "GET",
+        "endpoint": "/api/contacts/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/contacts/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/\"2a-ROhK52tYJy6pgE0bum6L/WLP1CE\"\r\nDate: Sat, 21 Nov 2026 20:59:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":2,\"ownerId\":2,\"data\":\"bob contacts\"}"
+    },
+    "e77980c8bf544ab2dd96717a87236b2744980a29_1": {
+        "verb": "GET",
+        "endpoint": "/api/invoices/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/invoices/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/\"2a-GvSu0I2YqLsdMETvkTEEPPJlQAs\"\r\nDate: Sat, 21 Nov 2026 20:59:17 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":3,\"ownerId\":2,\"data\":\"bob invoices\"}"
+    },
+    "f34e501f35ea401c67ea6df0216d7c5128448b6a_1": {
+        "verb": "GET",
+        "endpoint": "/api/carts/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/carts/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:18 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "f34e501f35ea401c67ea6df0216d7c5128448b6a_2": {
+        "verb": "GET",
+        "endpoint": "/api/carts/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/carts/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:18 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "f42e56bc34c4c980d88831331d106848ad9ce576_1": {
+        "verb": "GET",
+        "endpoint": "/api/settings/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/settings/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 42\r\nETag: W/\"2a-MovdFaqUYotX+DaJJfYWMJGBrqE\"\r\nDate: Sat, 21 Nov 2026 20:59:19 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":6,\"ownerId\":2,\"data\":\"bob settings\"}"
+    },
+    "f741db21905331edbc7aee0072528ad5a402b3c0_1": {
+        "verb": "GET",
+        "endpoint": "/api/documents/{id}",
+        "valid": 1,
+        "matching_prefix": [],
+        "request": "GET /api/documents/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 43\r\nETag: W/\"2b-JBtt7ocuWUHa8n4KFRfMc1Mhq8M\"\r\nDate: Sat, 21 Nov 2026 20:59:19 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":5,\"ownerId\":2,\"data\":\"bob documents\"}"
+    },
+    "f883c8cb8325b7a553cd9b06f9884226449df4c6_1": {
+        "verb": "GET",
+        "endpoint": "/api/comments/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/comments/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:20 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    },
+    "f883c8cb8325b7a553cd9b06f9884226449df4c6_2": {
+        "verb": "GET",
+        "endpoint": "/api/comments/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "request": "GET /api/comments/{id} HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+        "response": "HTTP/1.1 404 Not Found\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 21\r\nETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"\r\nDate: Sat, 21 Nov 2026 20:59:20 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"error\":\"not found\"}"
+    }}

@@ -1,0 +1,10 @@
+{
+  "checkers": {
+    "namespacerule": {
+      "trigger_on_dynamic_objects": true,
+      "trigger_objects": [
+        "/api/"
+      ]
+    }
+  }
+}

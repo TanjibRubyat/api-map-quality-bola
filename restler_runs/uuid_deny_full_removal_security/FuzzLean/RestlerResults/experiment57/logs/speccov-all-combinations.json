@@ -1,0 +1,2043 @@
+{
+    "1715daf0651a75b28da157c74071898be4a8118e_1": {
+        "verb": "GET",
+        "endpoint": "/api/notifications/{id}",
+        "verb_endpoint": "GET /api/notifications/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 0,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:27",
+            "request_verb": "GET",
+            "request_uri": "/api/notifications/8f74bc0d-5c60-4f47-be5a-642d46f8c567",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:27 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "1715daf0651a75b28da157c74071898be4a8118e_2": {
+        "verb": "GET",
+        "endpoint": "/api/notifications/{id}",
+        "verb_endpoint": "GET /api/notifications/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 0,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:27",
+            "request_verb": "GET",
+            "request_uri": "/api/notifications/8cd8d51c-715d-4149-8692-2488ee44010b",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:27 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "1814887500003af02bc7ada4b98f987fcfa4afbe_1": {
+        "verb": "GET",
+        "endpoint": "/api/reviews/{id}",
+        "verb_endpoint": "GET /api/reviews/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 1,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:27",
+            "request_verb": "GET",
+            "request_uri": "/api/reviews/1acb85c5-cf43-44f3-a5d1-8ac397e57301",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:27 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "1814887500003af02bc7ada4b98f987fcfa4afbe_2": {
+        "verb": "GET",
+        "endpoint": "/api/reviews/{id}",
+        "verb_endpoint": "GET /api/reviews/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 1,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:28",
+            "request_verb": "GET",
+            "request_uri": "/api/reviews/83b3f4ba-f71b-40ed-bc93-adcfea421a04",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:28 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "1c06b0a944ad98e32c96d113835bf6e3694b189b_1": {
+        "verb": "GET",
+        "endpoint": "/api/sessions/{id}",
+        "verb_endpoint": "GET /api/sessions/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 2,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:28",
+            "request_verb": "GET",
+            "request_uri": "/api/sessions/881032f0-b8a1-4762-9243-ee093a965c7c",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:28 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "1c06b0a944ad98e32c96d113835bf6e3694b189b_2": {
+        "verb": "GET",
+        "endpoint": "/api/sessions/{id}",
+        "verb_endpoint": "GET /api/sessions/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 2,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:28",
+            "request_verb": "GET",
+            "request_uri": "/api/sessions/ddf7d476-625b-43ea-a96f-0b12a2b7cb05",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:28 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "27ba89b3d20eb1f029f062b20f1eadb287ede2d3_1": {
+        "verb": "GET",
+        "endpoint": "/api/payments/{id}",
+        "verb_endpoint": "GET /api/payments/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 3,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:28",
+            "request_verb": "GET",
+            "request_uri": "/api/payments/f149e8f6-99fc-47f7-a362-db0958094b72",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:28 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "27ba89b3d20eb1f029f062b20f1eadb287ede2d3_2": {
+        "verb": "GET",
+        "endpoint": "/api/payments/{id}",
+        "verb_endpoint": "GET /api/payments/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 3,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:28",
+            "request_verb": "GET",
+            "request_uri": "/api/payments/6bb6c4a7-e6ba-4b93-8668-31f66456b853",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:28 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "297cc1c81f7eb2c8713409714b1255a1998133d6_1": {
+        "verb": "GET",
+        "endpoint": "/api/wishlists/{id}",
+        "verb_endpoint": "GET /api/wishlists/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 4,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:29",
+            "request_verb": "GET",
+            "request_uri": "/api/wishlists/5a10b1c3-9beb-4397-87c1-f9595ad075a0",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:29 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "297cc1c81f7eb2c8713409714b1255a1998133d6_2": {
+        "verb": "GET",
+        "endpoint": "/api/wishlists/{id}",
+        "verb_endpoint": "GET /api/wishlists/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 4,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:29",
+            "request_verb": "GET",
+            "request_uri": "/api/wishlists/556cea61-af3e-4f38-b990-9ea292a481e6",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:29 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "2a40e133754bbc20fd598bf1244b489446ac7332_1": {
+        "verb": "GET",
+        "endpoint": "/api/orders/{id}",
+        "verb_endpoint": "GET /api/orders/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 5,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:29",
+            "request_verb": "GET",
+            "request_uri": "/api/orders/83739c3d-c924-40ba-847f-3f29e617da03",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:29 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "2a40e133754bbc20fd598bf1244b489446ac7332_2": {
+        "verb": "GET",
+        "endpoint": "/api/orders/{id}",
+        "verb_endpoint": "GET /api/orders/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 5,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:29",
+            "request_verb": "GET",
+            "request_uri": "/api/orders/8745cf9c-a3d9-4350-bf57-101e6522c7cf",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:29 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "31ab9defb5b6a2ae5b8702e43202d2ce985ced42_1": {
+        "verb": "GET",
+        "endpoint": "/api/me",
+        "verb_endpoint": "GET /api/me",
+        "valid": 1,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "200",
+        "status_text": "OK",
+        "error_message": null,
+        "request_order": 6,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:29",
+            "request_verb": "GET",
+            "request_uri": "/api/me",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "200",
+            "response_status_text": "OK",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 1234",
+                "ETag: W/\"4d2-2aockHqfJCihfSUgARzlJzQKfck\"",
+                "Date: Sat, 21 Nov 2026 21:00:29 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"id\":2,\"username\":\"bob\",\"owns\":{\"orders\":\"a4e1dd3a-e3b3-06fd-581c-4d9e6df862ab\",\"invoices\":\"02bd5f37-7db1-2b2e-9f16-84e96a4bfbab\",\"messages\":\"7f134545-f560-72cc-bfb9-4804fba0ddca\",\"documents\":\"d631f2cd-7d5b-ffce-5c35-abf92587c8c3\",\"payments\":\"3882cbc8-cc93-24bf-4d42-57865f0d2393\",\"addresses\":\"3ce64712-e831-617c-3a06-1fb81c2f7536\",\"tickets\":\"97564f7f-5946-59a7-28f8-24f6124389ab\",\"bookings\":\"9aac39bc-56ee-38d2-6bd3-1293963ee0ba\",\"reviews\":\"abc6d868-361b-f842-bcfd-229b32461a17\",\"notifications\":\"53ccefca-92b2-f7c5-c9f2-63110edcf063\",\"carts\":\"6f22731f-b0a2-ef92-f08b-510ffd45ccda\",\"wishlists\":\"e0ae022c-d3fa-9ffe-ecb7-85d36dc65033\",\"subscriptions\":\"77fba2fb-aa54-f850-637c-fcaf82dcd87c\",\"transactions\":\"fdc2092d-1403-02bb-3d0d-7cbdf50cc669\",\"reports\":\"03fe4228-7046-3341-9024-ac566f826292\",\"files\":\"363a470e-1e6f-2d06-e7de-4895fe9e773d\",\"comments\":\"c29380d1-4b8d-8e85-1e34-fa166c6512ec\",\"sessions\":\"b1e08795-c459-e59c-72e6-307b9028bdb2\",\"apikeys\":\"84eebfdf-4309-5a6b-9c7b-cb7a2b05af77\",\"contacts\":\"6582a178-c761-5b8e-40ae-764ffc914696\",\"events\":\"a423da9e-5b51-53b9-f73c-4a6703b93791\",\"tasks\":\"2893fc4d-4efe-3efe-0b8f-27321e6fbb97\",\"profiles\":\"56283664-231d-b2c2-ac41-d0757b775cd5\",\"settings\":\"8f3429d0-3597-27ee-62fc-188a52fed176\"}}"
+        },
+        "tracked_parameters": {}
+    },
+    "36442e264e9f86a4d53259d4a7e817399b0e16ca_1": {
+        "verb": "GET",
+        "endpoint": "/api/events/{id}",
+        "verb_endpoint": "GET /api/events/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 7,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:30",
+            "request_verb": "GET",
+            "request_uri": "/api/events/fe864a37-88e6-4eb0-a4b8-1f3ced1d77b5",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:30 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "36442e264e9f86a4d53259d4a7e817399b0e16ca_2": {
+        "verb": "GET",
+        "endpoint": "/api/events/{id}",
+        "verb_endpoint": "GET /api/events/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 7,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:30",
+            "request_verb": "GET",
+            "request_uri": "/api/events/5d26d424-1a7a-48cb-82e8-cca56e9fe35f",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:30 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "365e1f06d091f398322ef31bf7ad36b2261d3833_1": {
+        "verb": "GET",
+        "endpoint": "/api/subscriptions/{id}",
+        "verb_endpoint": "GET /api/subscriptions/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 8,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:31",
+            "request_verb": "GET",
+            "request_uri": "/api/subscriptions/1a657c80-a19f-4033-8712-3e32b56e7ac2",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:31 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "365e1f06d091f398322ef31bf7ad36b2261d3833_2": {
+        "verb": "GET",
+        "endpoint": "/api/subscriptions/{id}",
+        "verb_endpoint": "GET /api/subscriptions/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 8,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:31",
+            "request_verb": "GET",
+            "request_uri": "/api/subscriptions/ae05660e-10c9-4240-8b8d-8b42601ad201",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:31 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "4b29da29e6b107944a9d13a00e429cac67ac22ac_1": {
+        "verb": "GET",
+        "endpoint": "/api/files/{id}",
+        "verb_endpoint": "GET /api/files/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 9,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:31",
+            "request_verb": "GET",
+            "request_uri": "/api/files/17f0385f-9dd2-4c10-acdd-9540396ab7ac",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:31 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "4b29da29e6b107944a9d13a00e429cac67ac22ac_2": {
+        "verb": "GET",
+        "endpoint": "/api/files/{id}",
+        "verb_endpoint": "GET /api/files/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 9,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:32",
+            "request_verb": "GET",
+            "request_uri": "/api/files/07d77a21-8f52-4994-96fb-c72a7e88290f",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:32 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "640d0cc5f1c16a6cc016823bcf1c43104fed7173_1": {
+        "verb": "GET",
+        "endpoint": "/api/profiles/{id}",
+        "verb_endpoint": "GET /api/profiles/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 10,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:32",
+            "request_verb": "GET",
+            "request_uri": "/api/profiles/98d2f571-fae1-4950-98e0-768ebf774163",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:32 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "640d0cc5f1c16a6cc016823bcf1c43104fed7173_2": {
+        "verb": "GET",
+        "endpoint": "/api/profiles/{id}",
+        "verb_endpoint": "GET /api/profiles/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 10,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:32",
+            "request_verb": "GET",
+            "request_uri": "/api/profiles/0c5d820d-488a-4084-b687-2628d4bb641f",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:32 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "704113f020cd15bced85a3d07246c095e7cba4b8_1": {
+        "verb": "GET",
+        "endpoint": "/api/messages/{id}",
+        "verb_endpoint": "GET /api/messages/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 11,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:32",
+            "request_verb": "GET",
+            "request_uri": "/api/messages/b1c1260b-a17d-4bbf-a229-07281b71be36",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:32 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "704113f020cd15bced85a3d07246c095e7cba4b8_2": {
+        "verb": "GET",
+        "endpoint": "/api/messages/{id}",
+        "verb_endpoint": "GET /api/messages/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 11,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:33",
+            "request_verb": "GET",
+            "request_uri": "/api/messages/23f394b8-134e-4dc7-88e3-40575223454f",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:33 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "80811cea8616b60ad7f82b3c472c543626a00910_1": {
+        "verb": "GET",
+        "endpoint": "/api/apikeys/{id}",
+        "verb_endpoint": "GET /api/apikeys/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 12,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:33",
+            "request_verb": "GET",
+            "request_uri": "/api/apikeys/3f77d791-3a32-4d6c-9f0e-e44658e8010e",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:33 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "80811cea8616b60ad7f82b3c472c543626a00910_2": {
+        "verb": "GET",
+        "endpoint": "/api/apikeys/{id}",
+        "verb_endpoint": "GET /api/apikeys/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 12,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:33",
+            "request_verb": "GET",
+            "request_uri": "/api/apikeys/27bbf455-1772-45d1-91cc-ebacd643448a",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:33 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "8b42a5e73a06fc608775c138c4eba86f7a1eb111_1": {
+        "verb": "GET",
+        "endpoint": "/api/tickets/{id}",
+        "verb_endpoint": "GET /api/tickets/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 13,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:33",
+            "request_verb": "GET",
+            "request_uri": "/api/tickets/77e3e8e5-8c32-412d-a237-e32833cf7e35",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:33 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "8b42a5e73a06fc608775c138c4eba86f7a1eb111_2": {
+        "verb": "GET",
+        "endpoint": "/api/tickets/{id}",
+        "verb_endpoint": "GET /api/tickets/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 13,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:34",
+            "request_verb": "GET",
+            "request_uri": "/api/tickets/c9812781-7d8a-4c6e-bb27-f09ca09084f3",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:34 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "8d1170bb82d3030aeed1d03c6599ef764f475c8b_1": {
+        "verb": "GET",
+        "endpoint": "/api/bookings/{id}",
+        "verb_endpoint": "GET /api/bookings/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 14,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:34",
+            "request_verb": "GET",
+            "request_uri": "/api/bookings/57b8c1cf-feb2-4e9a-b23c-b99ea22555f9",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:34 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "8d1170bb82d3030aeed1d03c6599ef764f475c8b_2": {
+        "verb": "GET",
+        "endpoint": "/api/bookings/{id}",
+        "verb_endpoint": "GET /api/bookings/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 14,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:34",
+            "request_verb": "GET",
+            "request_uri": "/api/bookings/0876c8bb-dee9-48b7-a037-add1c3b24a12",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:34 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "905a2f0cb6f937e1f6d4ee39bb365a895a128468_1": {
+        "verb": "GET",
+        "endpoint": "/api/reports/{id}",
+        "verb_endpoint": "GET /api/reports/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 15,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:34",
+            "request_verb": "GET",
+            "request_uri": "/api/reports/0cf6ab97-9558-4abb-9112-d68f094a1941",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:34 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "905a2f0cb6f937e1f6d4ee39bb365a895a128468_2": {
+        "verb": "GET",
+        "endpoint": "/api/reports/{id}",
+        "verb_endpoint": "GET /api/reports/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 15,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:34",
+            "request_verb": "GET",
+            "request_uri": "/api/reports/dbb5cf67-1561-43ae-afb2-fbfc92a019ae",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:34 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "9968fe58c6ebf6a94212e8f9b43922774541bda6_1": {
+        "verb": "GET",
+        "endpoint": "/api/addresses/{id}",
+        "verb_endpoint": "GET /api/addresses/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 16,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:35",
+            "request_verb": "GET",
+            "request_uri": "/api/addresses/c0e66825-6999-45f5-bba2-74fddcd6b6fb",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:35 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "9968fe58c6ebf6a94212e8f9b43922774541bda6_2": {
+        "verb": "GET",
+        "endpoint": "/api/addresses/{id}",
+        "verb_endpoint": "GET /api/addresses/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 16,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:35",
+            "request_verb": "GET",
+            "request_uri": "/api/addresses/3f8fdba1-d384-4989-9eb2-77d1c3f3ac80",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:35 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "c2befbb0bfdeee8b740be6238dd5fb6a39fa80a3_1": {
+        "verb": "GET",
+        "endpoint": "/api/transactions/{id}",
+        "verb_endpoint": "GET /api/transactions/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 17,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:35",
+            "request_verb": "GET",
+            "request_uri": "/api/transactions/98c8cd98-3648-41ca-aaef-e83c61a99c3b",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:35 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "c2befbb0bfdeee8b740be6238dd5fb6a39fa80a3_2": {
+        "verb": "GET",
+        "endpoint": "/api/transactions/{id}",
+        "verb_endpoint": "GET /api/transactions/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 17,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:35",
+            "request_verb": "GET",
+            "request_uri": "/api/transactions/53e148c1-7d2b-4adb-973a-f347fd962abb",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:35 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "c4a0e16200a476d41759d7a12cc9a542e0e0245e_1": {
+        "verb": "POST",
+        "endpoint": "/api/login",
+        "verb_endpoint": "POST /api/login",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "401",
+        "status_text": "Unauthorized",
+        "error_message": "{\"error\":\"bad credentials\"}",
+        "request_order": 18,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:36",
+            "request_verb": "POST",
+            "request_uri": "/api/login",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "Content-Type: application/json",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": "{\n    \"username\":\"fuzzstring\",\n    \"password\":\"fuzzstring\"}\r\n",
+            "response_status_code": "401",
+            "response_status_text": "Unauthorized",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 27",
+                "ETag: W/\"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo\"",
+                "Date: Sat, 21 Nov 2026 21:00:36 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"bad credentials\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "c4a0e16200a476d41759d7a12cc9a542e0e0245e_2": {
+        "verb": "POST",
+        "endpoint": "/api/login",
+        "verb_endpoint": "POST /api/login",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "401",
+        "status_text": "Unauthorized",
+        "error_message": "{\"error\":\"bad credentials\"}",
+        "request_order": 18,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:36",
+            "request_verb": "POST",
+            "request_uri": "/api/login",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "Content-Type: application/json",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": "{\"username\":\"fuzzstring\",\"password\":\"fuzzstring\"}",
+            "response_status_code": "401",
+            "response_status_text": "Unauthorized",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 27",
+                "ETag: W/\"1b-3Zg40UsVxSpc9jF6OE4WrlDS7uo\"",
+                "Date: Sat, 21 Nov 2026 21:00:36 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"bad credentials\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "cbdd8f1e7aa6893c61f8306c43a771fdabf6ae8c_1": {
+        "verb": "GET",
+        "endpoint": "/api/tasks/{id}",
+        "verb_endpoint": "GET /api/tasks/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 19,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:36",
+            "request_verb": "GET",
+            "request_uri": "/api/tasks/bca0c08b-6212-4765-93c3-35c0e2c679db",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:36 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "cbdd8f1e7aa6893c61f8306c43a771fdabf6ae8c_2": {
+        "verb": "GET",
+        "endpoint": "/api/tasks/{id}",
+        "verb_endpoint": "GET /api/tasks/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 19,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:36",
+            "request_verb": "GET",
+            "request_uri": "/api/tasks/861fa115-f70b-4b4f-9e65-d8d59dced118",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:36 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "d6e0fa31b9e8a6f8c7471892896c5604dfae3af8_1": {
+        "verb": "GET",
+        "endpoint": "/api/contacts/{id}",
+        "verb_endpoint": "GET /api/contacts/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 20,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:37",
+            "request_verb": "GET",
+            "request_uri": "/api/contacts/7bf43a90-21ba-4e4e-a6c3-e1ff27a8a2d1",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:36 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "d6e0fa31b9e8a6f8c7471892896c5604dfae3af8_2": {
+        "verb": "GET",
+        "endpoint": "/api/contacts/{id}",
+        "verb_endpoint": "GET /api/contacts/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 20,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:37",
+            "request_verb": "GET",
+            "request_uri": "/api/contacts/9afc36b2-2e03-44d5-9d01-312bef14d50d",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:37 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "e77980c8bf544ab2dd96717a87236b2744980a29_1": {
+        "verb": "GET",
+        "endpoint": "/api/invoices/{id}",
+        "verb_endpoint": "GET /api/invoices/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 21,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:37",
+            "request_verb": "GET",
+            "request_uri": "/api/invoices/9ea179ee-c69e-47a3-bf06-8dcf54b80769",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:37 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "e77980c8bf544ab2dd96717a87236b2744980a29_2": {
+        "verb": "GET",
+        "endpoint": "/api/invoices/{id}",
+        "verb_endpoint": "GET /api/invoices/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 21,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:37",
+            "request_verb": "GET",
+            "request_uri": "/api/invoices/07f662f9-cd07-4607-a8ac-03a5bffcf457",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:37 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f34e501f35ea401c67ea6df0216d7c5128448b6a_1": {
+        "verb": "GET",
+        "endpoint": "/api/carts/{id}",
+        "verb_endpoint": "GET /api/carts/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 22,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:37",
+            "request_verb": "GET",
+            "request_uri": "/api/carts/aa1490fc-a394-4c73-a293-8dfcaf0b2050",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:37 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f34e501f35ea401c67ea6df0216d7c5128448b6a_2": {
+        "verb": "GET",
+        "endpoint": "/api/carts/{id}",
+        "verb_endpoint": "GET /api/carts/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 22,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:38",
+            "request_verb": "GET",
+            "request_uri": "/api/carts/b74e399d-002b-41cb-9ad9-c1e6eb92da04",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:38 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f42e56bc34c4c980d88831331d106848ad9ce576_1": {
+        "verb": "GET",
+        "endpoint": "/api/settings/{id}",
+        "verb_endpoint": "GET /api/settings/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 23,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:38",
+            "request_verb": "GET",
+            "request_uri": "/api/settings/7e18359c-3ed8-416f-857b-378572e2094d",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:38 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f42e56bc34c4c980d88831331d106848ad9ce576_2": {
+        "verb": "GET",
+        "endpoint": "/api/settings/{id}",
+        "verb_endpoint": "GET /api/settings/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 23,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:38",
+            "request_verb": "GET",
+            "request_uri": "/api/settings/9d8a0ed0-7187-4bd6-b364-2376454a4694",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:38 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f741db21905331edbc7aee0072528ad5a402b3c0_1": {
+        "verb": "GET",
+        "endpoint": "/api/documents/{id}",
+        "verb_endpoint": "GET /api/documents/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 24,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:38",
+            "request_verb": "GET",
+            "request_uri": "/api/documents/ab2ae0ff-ef86-4d4a-bf36-ca6b35136e6b",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:38 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f741db21905331edbc7aee0072528ad5a402b3c0_2": {
+        "verb": "GET",
+        "endpoint": "/api/documents/{id}",
+        "verb_endpoint": "GET /api/documents/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 24,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:38",
+            "request_verb": "GET",
+            "request_uri": "/api/documents/f4e77ce5-4c26-40f9-94f3-e474e31659e8",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:38 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f883c8cb8325b7a553cd9b06f9884226449df4c6_1": {
+        "verb": "GET",
+        "endpoint": "/api/comments/{id}",
+        "verb_endpoint": "GET /api/comments/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 25,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:39",
+            "request_verb": "GET",
+            "request_uri": "/api/comments/eaca9d62-b1b1-4f15-bede-3f0764745267",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:39 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    },
+    "f883c8cb8325b7a553cd9b06f9884226449df4c6_2": {
+        "verb": "GET",
+        "endpoint": "/api/comments/{id}",
+        "verb_endpoint": "GET /api/comments/{id}",
+        "valid": 0,
+        "matching_prefix": [],
+        "invalid_due_to_sequence_failure": 0,
+        "invalid_due_to_resource_failure": 0,
+        "invalid_due_to_parser_failure": 0,
+        "invalid_due_to_500": 0,
+        "status_code": "404",
+        "status_text": "Not Found",
+        "error_message": "{\"error\":\"not found\"}",
+        "request_order": 25,
+        "sample_request": {
+            "request_sent_timestamp": null,
+            "response_received_timestamp": "2026-11-21 21:00:39",
+            "request_verb": "GET",
+            "request_uri": "/api/comments/29f51bea-1c7a-45a7-9198-7e36ffe9cf43",
+            "request_headers": [
+                "Accept: application/json",
+                "Host: host.docker.internal",
+                "AUTHORIZATION TOKEN"
+            ],
+            "request_body": null,
+            "response_status_code": "404",
+            "response_status_text": "Not Found",
+            "response_headers": [
+                "X-Powered-By: Express",
+                "Content-Type: application/json; charset=utf-8",
+                "Content-Length: 21",
+                "ETag: W/\"15-3jlv4LtvSUoQruAmr3ef7Px06u0\"",
+                "Date: Sat, 21 Nov 2026 21:00:39 GMT",
+                "Connection: keep-alive",
+                "Keep-Alive: timeout=5"
+            ],
+            "response_body": "{\"error\":\"not found\"}"
+        },
+        "tracked_parameters": {}
+    }}

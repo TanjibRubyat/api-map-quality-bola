@@ -1,0 +1,43 @@
+Restler Information: 0 : Starting task FuzzLean...
+    DateTime=2026-11-21T21:02:32.0173182Z
+Restler Information: 0 : Launching 'python3 --version'
+    DateTime=2026-11-21T21:02:32.9124970Z
+Restler Information: 0 : Launching 'python --version'
+    DateTime=2026-11-21T21:02:32.9132781Z
+Restler Information: 0 : Process execution terminated in 00:00:00.0160242 with exit code 0x0: 'python3 --version'
+    DateTime=2026-11-21T21:02:32.9427351Z
+Restler Information: 0 : Process execution terminated in 00:00:00.0190848 with exit code 0x0: 'python --version'
+    DateTime=2026-11-21T21:02:32.9428621Z
+Restler Information: 0 : (53) python --version exited with code: 0
+    DateTime=2026-11-21T21:02:32.9502930Z
+Restler Information: 0 : (52) python3 --version exited with code: 0
+    DateTime=2026-11-21T21:02:32.9504464Z
+Restler Information: 0 : Launching 'python3 -B "/RESTler/restler/../engine/restler.py" --restler_grammar "/work/Compile/grammar.py" --custom_mutations "/work/Compile/dict.json" --set_version 9.3.1  --token_refresh_interval 3600 --token_refresh_cmd "python3 /work/tokens.py"  --no_ssl --host host.docker.internal  --settings "/work/settings.json" --disable_checkers * --enable_checkers namespacerule   --target_port 3001 --include_user_agent --no_tokens_in_logs t --garbage_collection_interval 30 --fuzzing_mode directed-smoke-test'
+    DateTime=2026-11-21T21:02:32.9772230Z
+Restler Information: 0 : Process execution terminated in 00:00:15.9478571 with exit code 0x0: 'python3 -B "/RESTler/restler/../engine/restler.py" --restler_grammar "/work/Compile/grammar.py" --custom_mutations "/work/Compile/dict.json" --set_version 9.3.1  --token_refresh_interval 3600 --token_refresh_cmd "python3 /work/tokens.py"  --no_ssl --host host.docker.internal  --settings "/work/settings.json" --disable_checkers * --enable_checkers namespacerule   --target_port 3001 --include_user_agent --no_tokens_in_logs t --garbage_collection_interval 30 --fuzzing_mode directed-smoke-test'
+    DateTime=2026-11-21T21:02:48.9254156Z
+Restler Information: 0 : (56) python3 -B "/RESTler/restler/../engine/restler.py" --restler_grammar "/work/Compile/grammar.py" --custom_mutations "/work/Compile/dict.json" --set_version 9.3.1  --token_refresh_interval 3600 --token_refresh_cmd "python3 /work/tokens.py"  --no_ssl --host host.docker.internal  --settings "/work/settings.json" --disable_checkers * --enable_checkers namespacerule   --target_port 3001 --include_user_agent --no_tokens_in_logs t --garbage_collection_interval 30 --fuzzing_mode directed-smoke-test exited with code: 0
+    DateTime=2026-11-21T21:02:48.9259782Z
+Restler Information: 0 : Launching 'dotnet "/RESTler/restler/../resultsAnalyzer/Restler.ResultsAnalyzer.dll" analyze "/work/FuzzLean" --output_dir "/work/FuzzLean/ResponseBuckets" --dictionary_file "/work/Compile/dict.json" --max_instances_per_bucket 10'
+    DateTime=2026-11-21T21:02:48.9984213Z
+Restler Information: 0 : Process execution terminated in 00:00:00.5751095 with exit code 0x0: 'dotnet "/RESTler/restler/../resultsAnalyzer/Restler.ResultsAnalyzer.dll" analyze "/work/FuzzLean" --output_dir "/work/FuzzLean/ResponseBuckets" --dictionary_file "/work/Compile/dict.json" --max_instances_per_bucket 10'
+    DateTime=2026-11-21T21:02:49.5737566Z
+Restler Information: 0 : (62) dotnet "/RESTler/restler/../resultsAnalyzer/Restler.ResultsAnalyzer.dll" analyze "/work/FuzzLean" --output_dir "/work/FuzzLean/ResponseBuckets" --dictionary_file "/work/Compile/dict.json" --max_instances_per_bucket 10 exited with code: 0
+    DateTime=2026-11-21T21:02:49.5742223Z
+Restler Information: 0 : Request coverage (successful / total): 13 / 26
+    DateTime=2026-11-21T21:02:49.8710471Z
+Restler Information: 0 : Attempted requests: 26 / 26
+    DateTime=2026-11-21T21:02:49.8711022Z
+Restler Information: 0 : Bugs were found!
+    DateTime=2026-11-21T21:02:49.8787505Z
+Restler Information: 0 : Bug buckets:
+    DateTime=2026-11-21T21:02:49.8788116Z
+Restler Information: 0 : 
+NameSpaceRuleChecker_20x: 13
+    DateTime=2026-11-21T21:02:49.8818415Z
+Restler Information: 0 : See 'coverage_failures_to_investigate.txt' to investigate API coverage.
+    DateTime=2026-11-21T21:02:50.0688881Z
+Restler Information: 0 : Task FuzzLean succeeded.
+    DateTime=2026-11-21T21:02:50.0773673Z
+Restler Information: 0 : Collecting logs...
+    DateTime=2026-11-21T21:02:50.4902046Z

@@ -1,0 +1,16 @@
+{
+    "status_code": "200",
+    "checker_name": "NameSpaceRuleChecker",
+    "reproducible": false,
+    "verb": "GET",
+    "endpoint": "/api/sessions/{id}",
+    "status_text": "OK",
+    "request_sequence": [
+        {
+            "producer_timing_delay": 0,
+            "max_async_wait_time": 0,
+            "replay_request": "GET /api/sessions/811ee63f-8fb1-4258-bdf5-09255812c34a HTTP/1.1\r\nAccept: application/json\r\nHost: host.docker.internal\r\nAUTHORIZATION TOKEN\r\n\r\n",
+            "response": "HTTP/1.1 200 OK\r\nX-Powered-By: Express\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: 79\r\nETag: W/\"4f-ZFjGfpUfR7nwo3IUI30LC71Im+8\"\r\nDate: Sat, 21 Nov 2026 21:03:45 GMT\r\nConnection: keep-alive\r\nKeep-Alive: timeout=5\r\n\r\n{\"id\":\"b1e08795-c459-e59c-72e6-307b9028bdb2\",\"ownerId\":2,\"data\":\"bob sessions\"}"
+        }
+    ]
+}
