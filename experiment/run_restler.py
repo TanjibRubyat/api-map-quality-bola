@@ -23,6 +23,10 @@ and UseBodyExamples switched on, so it may use the example values written in the
 specification instead of its default dictionary values. Nothing is added by hand.
     python experiment/run_restler.py --use-examples --pilot      (2 runs, check first)
     python experiment/run_restler.py --use-examples              (all 66 runs)
+
+With --swap-users, alice sends the first request and bob replays it.
+    python experiment/run_restler.py --swap-users                (all 66 runs)
+Results: results/extension/restler_swapped_results.csv
 Results: results/extension/restler_examples_results.csv
 """
 import argparse
@@ -49,6 +53,11 @@ from run_experiment import load_json, wait_for_health, regen_spec, stop_server, 
 TOKENS_PY = '''print("{'app1': {}, 'app2': {}}")
 print("Authorization: Bearer token-bob")
 print("Authorization: Bearer token-alice")
+'''
+# --swap-users: alice sends the first request and bob replays it
+TOKENS_PY_SWAPPED = '''print("{'app1': {}, 'app2': {}}")
+print("Authorization: Bearer token-alice")
+print("Authorization: Bearer token-bob")
 '''
 SETTINGS = {"checkers": {"namespacerule": {"trigger_on_dynamic_objects": True,
                                            "trigger_objects": ["/api/"]}}}
@@ -86,7 +95,7 @@ def requested_paths(workdir):
     return seen
 
 
-def run_restler(spec, workdir, image, port, use_examples=False):
+def run_restler(spec, workdir, image, port, use_examples=False, swap_users=False):
     """Run RESTler compile + fuzz-lean with the namespace checker on one spec.
     Returns (flagged endpoint keys, error message or "")."""
     if os.path.isdir(workdir):
@@ -95,7 +104,7 @@ def run_restler(spec, workdir, image, port, use_examples=False):
     with open(os.path.join(workdir, "openapi.json"), "w", encoding="utf-8") as f:
         json.dump(spec, f, indent=2)
     with open(os.path.join(workdir, "tokens.py"), "w", encoding="utf-8") as f:
-        f.write(TOKENS_PY)
+        f.write(TOKENS_PY_SWAPPED if swap_users else TOKENS_PY)
     with open(os.path.join(workdir, "settings.json"), "w", encoding="utf-8") as f:
         json.dump(SETTINGS, f, indent=2)
     if not object_paths(spec):
@@ -137,10 +146,14 @@ def main():
     ap.add_argument("--workdir", default=None)
     ap.add_argument("--use-examples", action="store_true",
                     help="compile with UsePathExamples/UseQueryExamples/UseBodyExamples on")
+    ap.add_argument("--swap-users", action="store_true",
+                    help="alice sends the first request and bob replays it")
     ap.add_argument("--pilot", action="store_true",
                     help="only uuid + deny: complete spec and examples removed")
     args = ap.parse_args()
     tag = "restler_examples" if args.use_examples else "restler"
+    if args.swap_users:
+        tag += "_swapped"
     if args.out is None:
         args.out = os.path.join(ROOT, "results", "extension", f"{tag}_results.csv")
     if args.workdir is None:
@@ -177,7 +190,8 @@ def main():
                     t0 = time.time()
                     wd = os.path.join(args.workdir, name)
                     flagged, error = run_restler(spec, wd, args.image, args.port,
-                                                 use_examples=args.use_examples)
+                                                 use_examples=args.use_examples,
+                                                 swap_users=args.swap_users)
                     if args.pilot:
                         print(f"  requested: {requested_paths(wd)[:6]}", flush=True)
                     flagged &= set(truth)  # score object endpoints only
