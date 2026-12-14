@@ -1,31 +1,29 @@
 #!/usr/bin/env python3
 """
-degrade_spec.py  -  make a damaged copy of an OpenAPI map.
+degrade_spec.py  -  make a damaged copy of an OpenAPI specification.
 
-v3: the map is degraded by removing QUALITY from endpoints that stay listed,
-not only by hiding whole endpoints. Real maps are usually present but
-incomplete: they lack examples, response schemas, parameter docs or security
-info. Each of these is a separate "quality dimension" we can remove.
+The specification is degraded by removing parts from endpoints that stay
+listed, one dimension at a time, or by removing whole endpoints. The API itself
+is never changed, only the specification.
 
-Quality dimensions (each can be removed on its own):
+Dimensions (each can be removed on its own):
 
-  examples   : remove the example id on the parameter AND the example object in
-               the response. A tester then has no sample id to try, so it must
-               guess. Guessing works for small integer ids and fails for uuids.
-  schema     : remove the response body schema (the object's field list). A
-               tester can no longer learn which field names identify the owner,
-               so it cannot confirm whether a 200 really leaked another user's
-               object.
-  security   : remove the security requirement and (optionally) the scheme. A
-               spec-driven tester then does not know it must authenticate, so
-               its requests are rejected (401) and the endpoint is not tested.
-  parameters : remove the parameter list. A tester no longer knows there is an
-               id to manipulate, so it cannot perform the BOLA test.
-  endpoint   : remove the whole endpoint (the v2 "remove" damage). The most
-               destructive case: the endpoint is invisible, so it is never
-               tested.
-
-The underlying API is NEVER changed - only the map.
+  examples   : the example id on the path parameter. The tester then has no
+               sample id and must guess. Guessing works for small integer ids
+               and fails for uuids. The response example belongs to `schema`.
+  schema     : everything that describes the response body, the schema and the
+               response example together, because either one names the owner
+               field. The tester can then no longer confirm whether a 200 reply
+               holds another user's object, so precision can fall.
+  security   : the security requirement. The reference tester then sends its
+               first request without a token and retries with its token after a
+               401, so the endpoint is still tested.
+  parameters : the parameters block. The tester reads the {id} placeholder from
+               the path but loses the id's type and example, so it can only
+               guess blind. Note that OpenAPI requires every path placeholder to
+               be declared as a parameter, so a specification with this part
+               removed is not valid OpenAPI (see analysis/validate_specs.py).
+  endpoint   : the whole endpoint. It is then invisible and never tested.
 
 Usage (standalone):
   python degrade_spec.py --spec openapi.json --dimension examples \\

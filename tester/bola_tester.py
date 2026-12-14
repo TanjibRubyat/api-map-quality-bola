@@ -2,28 +2,44 @@
 """
 bola_tester.py  -  a spec-driven BOLA (broken object level authorization) tester.
 
-v3: this tester derives everything it needs from the OpenAPI map, so the QUALITY
-of the map directly controls what it can do. For each object endpoint it needs
-four things from the map:
+The tester takes what it knows about the API from the OpenAPI specification, so
+the completeness of the specification controls what it can do. For each object
+endpoint (a GET path with an id placeholder) it uses four parts of the
+specification. Each part is one dimension that the experiment removes:
 
-  1. AUTH    - a documented security requirement, so it knows to authenticate.
-               If none is documented, it sends no token, the server rejects the
-               request (401), and the endpoint cannot be tested.
-  2. ID      - a documented path parameter, so it knows there is an object id to
-               manipulate. If none is documented, it cannot perform the test.
-  3. A VALUE - an example id to try, or (if there is no example) a value it can
-               guess from the parameter type. Small integers are guessable;
-               uuids are not. So removing examples hurts most when ids are uuids.
-  4. CONFIRM - a response schema/example that names the owner field, so it can
-               check whether a 200 really returned ANOTHER user's object. Without
-               it, the tester falls back to treating any 200 as a leak, which can
-               cause false positives.
+  1. SECURITY   - the documented security requirement tells it to send a token.
+                  If none is documented, it first sends the request without a
+                  token and, after a 401 reply, retries with the token it already
+                  holds (credential reuse). The endpoint is still tested.
+  2. PARAMETERS - the documented path parameter gives the id's name, type and
+                  example. If the parameters block is missing, the tester reads
+                  the {id} placeholder from the path itself, so it still knows an
+                  id exists, but it loses the id's type and example.
+  3. EXAMPLES   - an example id to try. Without one it guesses: ids 2 to 10
+                  (1 to GUESS_MAX, skipping alice's own id) when the id is typed
+                  as an integer, ids 2 to 5 (BLIND_GUESS_MAX) when no type is
+                  documented, and nothing when the id is typed as a string or
+                  uuid, so such an endpoint is not tested.
+  4. SCHEMA     - a response schema or example that names the owner field
+                  (ownerId), so a 200 reply can be checked for another user's
+                  object. Without it, any 200 reply counts as a leak, which
+                  causes false positives when safe endpoints return the
+                  caller's own object.
 
-It authenticates as the ATTACKER only (default alice) and learns its own account
-id from /api/me (its own identity, which any client knows). The victim's ids come
-from the map's examples, not from a privileged feed (unless the HARVEST
-extension below is switched on) - so map quality, not a cheat,
-decides what it finds.
+Removing a whole ENDPOINT from the specification means it is never tested.
+
+The tester logs in as the attacker only (alice) and learns its own user id from
+/api/me. The victim's ids come from the specification's examples or from
+guessing, not from a privileged feed, so the specification decides what it
+finds. Two options, both off by default so the frozen results are unchanged,
+are used only by the extensions described in the dissertation (Section 6.6):
+
+  OWNER_INFERENCE=1  with no documented owner field, look for alice's own id in
+                     the reply instead of treating every 200 as a leak.
+  HARVEST=1          also log in as the victim (bob), read the ids he owns from
+                     /api/me, and use them when no example id is documented.
+
+Use this tester only on systems you own or have written permission to test.
 
 Usage:
   python bola_tester.py --spec openapi.json --base-url http://localhost:3000 \

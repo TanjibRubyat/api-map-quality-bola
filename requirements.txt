@@ -1,0 +1,5 @@
+requests
+matplotlib
+scipy
+pyyaml
+openapi-spec-validator

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-run_experiment.py  -  the main experiment (v3).
+run_experiment.py  -  the main experiment.
 
 Question: how much worse does BOLA detection get as the API map loses QUALITY,
 which pieces of quality matter, and does it depend on the API (guessable vs
