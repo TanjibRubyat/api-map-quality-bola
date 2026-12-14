@@ -21,7 +21,8 @@ four things from the map:
 
 It authenticates as the ATTACKER only (default alice) and learns its own account
 id from /api/me (its own identity, which any client knows). The victim's ids come
-from the map's examples, not from a privileged feed - so map quality, not a cheat,
+from the map's examples, not from a privileged feed (unless the HARVEST
+extension below is switched on) - so map quality, not a cheat,
 decides what it finds.
 
 Usage:
@@ -51,6 +52,15 @@ BLIND_GUESS_MAX = 5            # smaller budget when no type is declared at all
 # reply is the caller's own object and is not a leak.
 OWNER_INFERENCE = os.environ.get("OWNER_INFERENCE") == "1"
 
+# Extension (off by default, so the frozen results are unchanged). Real BOLA
+# testers often hold a second, victim account and collect that account's own
+# object ids before attacking. With HARVEST=1 the tester logs in as the victim
+# (HARVEST_VICTIM, default bob), reads the "owns" list from the documented
+# /api/me endpoint, and uses that id whenever the map gives no example. An
+# example in the map is still used first.
+HARVEST = os.environ.get("HARVEST") == "1"
+HARVEST_VICTIM = os.environ.get("HARVEST_VICTIM", "bob:bob123")
+
 
 def load_spec(path):
     with open(path, "r", encoding="utf-8") as f:
@@ -70,6 +80,24 @@ def own_identity(base_url, token):
                      headers={"Authorization": f"Bearer {token}"}, timeout=10)
     r.raise_for_status()
     return r.json().get("id")
+
+
+def victim_owned_ids(base_url, victim):
+    """HARVEST extension: log in as the victim and collect the ids of the
+    objects it owns from /api/me ({resource name: object id})."""
+    v_user, v_pass = victim.split(":", 1)
+    token = login(base_url, v_user, v_pass)
+    r = requests.get(f"{base_url}/api/me",
+                     headers={"Authorization": f"Bearer {token}"}, timeout=10)
+    r.raise_for_status()
+    return r.json().get("owns") or {}
+
+
+def _resource_key(path):
+    """The collection name just before the id placeholder, e.g. "orders" for
+    /api/orders/{id}. Used to look up a harvested id."""
+    m = re.search(r"/([^/{}]+)/\{[^}]+\}", path)
+    return m.group(1) if m else None
 
 
 def object_endpoints(spec):
@@ -135,7 +163,7 @@ def _contains_own_id(response, own_id, requested_id):
     return any(v == own_id and v != requested_id for v in body.values())
 
 
-def test_endpoint(base_url, path, op, attacker_token, own_id):
+def test_endpoint(base_url, path, op, attacker_token, own_id, victim_ids=None):
     """Try to read another user's object via this endpoint, using only what the
     map documents. Returns a dict with tested/reported/reason.
 
@@ -181,8 +209,13 @@ def test_endpoint(base_url, path, op, attacker_token, own_id):
         declared_type = None
         id_source = "path_template"
 
+    harvested = (victim_ids or {}).get(_resource_key(path))
+
     if example is not None:
         candidates, strategy = [example], "example"
+    elif harvested is not None:
+        # HARVEST extension: the victim's own id, collected from /api/me.
+        candidates, strategy = [harvested], "harvested"
     elif declared_type == "integer":
         candidates = [i for i in range(1, GUESS_MAX + 1) if i != own_id]
         strategy = "typed_guess"
@@ -247,11 +280,12 @@ def scan(spec, base_url, attacker="alice:alice123", quiet=True):
     a_user, a_pass = attacker.split(":", 1)
     attacker_token = login(base_url, a_user, a_pass)
     own_id = own_identity(base_url, attacker_token)
+    victim_ids = victim_owned_ids(base_url, HARVEST_VICTIM) if HARVEST else None
 
     results = []
     for path in object_endpoints(spec):
         op = spec["paths"][path]["get"]
-        outcome = test_endpoint(base_url, path, op, attacker_token, own_id)
+        outcome = test_endpoint(base_url, path, op, attacker_token, own_id, victim_ids)
         key = f"GET {path}"
         outcome["endpoint"] = key
         results.append(outcome)
