@@ -3,3 +3,4 @@ __pycache__/
 restler_examples_runs/
 restler_swapped_runs/
 *.pyc
+.pytest_cache/

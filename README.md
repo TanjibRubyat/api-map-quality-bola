@@ -34,6 +34,7 @@ target-api/                Deliberately vulnerable Node.js/Express testbed
                              import the testbed into Akto (not used in the results)
 ground_truth.json          Which endpoints are really vulnerable
 tester/bola_tester.py      The reference tester (specification-driven, GET only)
+tests/test_project.py      24 automated tests of the degradation script and the tester
 experiment/
   degrade_spec.py            Removes one dimension (examples, schema, security, parameters, endpoint)
   run_experiment.py          The main experiment; starts and stops the testbed itself
@@ -98,6 +99,17 @@ runner sets by itself:
   `uuid` (unguessable ids).
 - `SAFE_MODE`: `deny` (safe endpoints reply 403) or `owndata` (safe endpoints
   reply 200 with the caller's own object).
+
+## Automated tests
+
+Twenty-four tests in `tests/test_project.py` check that each dimension removes
+only its own part of the specification, that seeds reproduce the same damage,
+and that the tester tries ids in the documented order. No server is needed.
+
+```
+pip install pytest
+python -m pytest tests -v
+```
 
 ## Extensions
 
