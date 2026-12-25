@@ -1,0 +1,17 @@
+group,condition,endpoints,of,percent,mean_percent_per_spec
+all,documented example,1419,16831,8.4,11.8
+all,must guess,2456,16831,14.6,5.9
+all,no id to try,12956,16831,77.0,82.3
+all,"no id to try, list documented",9319,16831,55.4,48.2
+all,"no id to try, no list documented",3637,16831,21.6,34.1
+all,example and owner field,157,16831,0.9,0.8
+all,id source and owner field,697,16831,4.1,1.7
+all,list needs no other id,4467,16831,26.5,20.9
+without Microsoft Graph,documented example,1419,12912,11.0,11.9
+without Microsoft Graph,must guess,2454,12912,19.0,5.9
+without Microsoft Graph,no id to try,9039,12912,70.0,82.3
+without Microsoft Graph,"no id to try, list documented",5402,12912,41.8,48.1
+without Microsoft Graph,"no id to try, no list documented",3637,12912,28.2,34.2
+without Microsoft Graph,example and owner field,157,12912,1.2,0.8
+without Microsoft Graph,id source and owner field,695,12912,5.4,1.7
+without Microsoft Graph,list needs no other id,3576,12912,27.7,20.9

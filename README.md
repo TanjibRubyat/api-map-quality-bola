@@ -123,6 +123,8 @@ environment variable with `$env:NAME="1"` and remove it afterwards with
 | Extension | Command | Output |
 | --- | --- | --- |
 | A. Public specification survey | see `analysis/spec_survey/README.md` | `results/extension/public_spec_survey_*.csv` |
+| A. List endpoints in the survey | see `analysis/spec_survey/scan_list_endpoints.py` (needs the survey clone) | `results/extension/public_spec_survey_lists.csv` |
+| A. Tester rules applied to the survey | `python analysis/spec_survey/apply_tester_rules.py` | `results/extension/public_spec_survey_tester_rules.csv` |
 | A. Hand check of owner fields | `python analysis/spec_survey/check_owner_sample.py` | `results/extension/owner_check_fields.csv`; verdicts in `analysis/spec_survey/owner_check_sample.csv` |
 | B. Owner-field inference | `OWNER_INFERENCE=1 python experiment/run_experiment.py --safe-modes owndata --out results/extension/owner_inference_results.csv` | `results/extension/owner_inference_*.csv` |
 | C. RESTler comparison | `python experiment/run_restler.py` (also `--use-examples`, `--swap-users`) | `results/extension/restler_*.csv` |
