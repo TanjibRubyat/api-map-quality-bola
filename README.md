@@ -41,6 +41,7 @@ experiment/
   analyse_results.py         Spearman trend tests and the separability test
   plot_results.py            Draws the three figures
   run_restler.py             Extension C: Microsoft RESTler on the same specifications
+  real_api/                  Extension E: the same check on two real APIs, Langflow and Gitea
 analysis/
   validate_specs.py          Checks every damaged specification with openapi-spec-validator
   spec_survey/               Extension A: survey of 2,632 public specifications, and the
@@ -50,7 +51,8 @@ results/
   experiment_trials.csv      Every individual run of the main experiment
   figure_*.png               The figures used in the dissertation
   spec_validity.csv          One row per damaged specification: valid OpenAPI or not
-  extension/                 Results of the four extensions (see its README.md)
+  extension/                 Results of extensions A to D (see its README.md)
+  real_api/                  Results of Extension E
 restler_runs/              RESTler logs and compiled grammars from the default run (Extension C)
 restler_pilot/             RESTler pilot with its example setting switched on; its
                            Compile/grammar.py is the source of Listing B.1
@@ -63,7 +65,7 @@ recreated by the commands below.
 
 - Node.js 18 or newer, with npm
 - Python 3.9 or newer
-- Docker Desktop, only for the RESTler comparison
+- Docker Desktop, only for the RESTler comparison and the real-API check
 - Git Bash or another Unix shell, only for the public specification survey
 
 ```
@@ -113,7 +115,7 @@ python -m pytest tests -v
 
 ## Extensions
 
-These were added after the `final-results` tag and do not change the frozen
+These five extensions were added after the `final-results` tag and do not change the frozen
 results. Commands are run from the project folder. In PowerShell, set an
 environment variable with `$env:NAME="1"` and remove it afterwards with
 `Remove-Item Env:NAME`.
@@ -125,6 +127,7 @@ environment variable with `$env:NAME="1"` and remove it afterwards with
 | B. Owner-field inference | `OWNER_INFERENCE=1 python experiment/run_experiment.py --safe-modes owndata --out results/extension/owner_inference_results.csv` | `results/extension/owner_inference_*.csv` |
 | C. RESTler comparison | `python experiment/run_restler.py` (also `--use-examples`, `--swap-users`) | `results/extension/restler_*.csv` |
 | D. Id collection with a second account | `HARVEST=1 python experiment/run_experiment.py --out results/extension/harvest_results.csv` | `results/extension/harvest_*.csv` |
+| E. Check on two real APIs | `python experiment/real_api/run_langflow.py --version 1.5.0` and `python experiment/real_api/run_gitea.py --version 1.27.2`, then the fixed versions 1.5.1 and 1.27.3 (setup in `experiment/real_api/README.md`) | `results/real_api/*.csv` |
 | Validity of damaged specifications | `python analysis/validate_specs.py` | `results/spec_validity.csv` |
 
 RESTler needs Docker and the RESTler image built once:
